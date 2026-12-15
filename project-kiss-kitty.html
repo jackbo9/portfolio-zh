@@ -12,67 +12,71 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="project-sound-explore-studio-sidebar.css?v=phase1-release">
+  <link rel="stylesheet" href="portfolio-edition.css">
 </head>
 <body>
   <a class="skip-link" href="#project">跳到项目内容</a>
   <div class="progress" aria-hidden="true"><i data-progress></i></div>
   <aside class="studio-index">
-    <div class="index-top"><a class="all-projects" href="index.html#about">← All projects</a><button class="index-toggle" type="button" aria-expanded="false" data-index-toggle>Project info</button></div>
-    <div class="studio-mark"><a href="index.html#about">JUNYAN LU</a><p>Product designer connecting<br>research, systems and running code.</p></div>
+    <div class="index-top"><a class="all-projects" href="index.html#about">← 所有项目</a><button class="index-toggle" type="button" aria-expanded="false" data-index-toggle>项目目录</button></div>
+    <div class="studio-mark"><a href="index.html#about">JUNYAN LU</a><p>产品与体验设计师</p></div>
     <div class="index-stack" data-index-stack>
       <article class="project-card is-current">
-        <span>Archive note / 01</span><h1>Kiss Kitty</h1>
+        <span>项目归档 / 01</span><h1>Kiss Kitty</h1>
         <p>探索日常行为信号怎样帮助猫主人更早意识到值得关注的健康变化。</p>
         <dl>
-          <div><dt>Type</dt><dd>Academic concept</dd></div>
-          <div><dt>Role</dt><dd>Individual service &amp; UX design</dd></div>
-          <div><dt>Focus</dt><dd>Behaviour signals + IoT</dd></div>
-          <div><dt>Status</dt><dd>Concept prototype</dd></div>
+          <div><dt>类型</dt><dd>课程概念项目</dd></div>
+          <div><dt>职责</dt><dd>独立完成服务与体验设计</dd></div>
+          <div><dt>重点</dt><dd>行为信号与物联网</dd></div>
+          <div><dt>状态</dt><dd>概念原型</dd></div>
         </dl>
       </article>
       <nav class="chapter-list" aria-label="项目章节">
-        <a href="#project" data-chapter-link="project"><span>01</span>Concept</a>
-        <a href="#system" data-chapter-link="system"><span>02</span>System</a>
-        <a href="#reflection" data-chapter-link="reflection"><span>03</span>Reflection</a>
+        <a href="#project" data-chapter-link="project"><span>01</span>设计概念</a>
+        <a href="#system" data-chapter-link="system"><span>02</span>服务系统</a>
+        <a href="#reflection" data-chapter-link="reflection"><span>03</span>回顾</a>
       </nav>
-      <a class="next-project" href="project-tangity-tribe.html"><span>Archive note / 02</span><strong>Tangity Tribe →</strong></a>
+      <a class="next-project" href="project-tangity-tribe.html"><span>下一案例</span><strong>Tangity Tribe →</strong></a>
     </div>
   </aside>
 
-  <main class="publication" id="project">
-    <figure class="paired-hero">
-      <img src="assets/portfolio-optimized/kiss-concept.jpg" alt="Kiss Kitty 概念与原型探索" width="1800" height="1013">
-      <img src="assets/portfolio-optimized/kiss-interface.jpg" alt="Kiss Kitty 行为与健康趋势界面" width="1800" height="1013">
-      <figcaption><span>Concept prototype</span><span>Service + interface</span></figcaption>
-    </figure>
+  <main class="publication edition ed-kiss" id="project">
+
     <section class="opening" data-chapter="project">
-      <div class="eyebrow">Archive note</div>
-      <h2>Notice a change<br>before naming a diagnosis.</h2>
+      <div class="folio"><span>01 / 设计概念</span></div>
+      <h2>主人怎样发现猫咪日常行为的变化？</h2>
       <div class="opening-copy">
         <p>猫咪的不适可能先表现为活动、叫声或日常节律的细微变化。这个项目把问题定义为“帮助主人注意到异常”，而不是让消费级设备替代兽医判断。</p>
-        <p>概念由环境中的采集触点、个人基线、趋势回顾和就医沟通组成。今天回看，它最有价值的部分是服务关系和风险边界，而不是当年的界面完成度。</p>
+        <p>概念由环境中的采集触点、个人基线、趋势回顾和就医沟通组成。</p>
       </div>
-    </section>
+    <figure class="paired-hero">
+      <a class="ed-zoom" href="assets/portfolio-optimized/kiss-concept.jpg"><img src="assets/portfolio-optimized/kiss-concept.jpg" alt="Kiss Kitty 概念与原型探索" width="1800" height="1013"></a>
+      <a class="ed-zoom" href="assets/portfolio-optimized/kiss-interface.jpg"><img src="assets/portfolio-optimized/kiss-interface.jpg" alt="Kiss Kitty 行为与健康趋势界面" width="1800" height="1013"></a>
+      <figcaption><span>概念原型</span><span>服务界面</span></figcaption>
+    </figure></section>
     <section class="mechanism" id="system" data-chapter="system">
-      <div class="eyebrow">System thought</div>
-      <div class="mechanism-grid"><h2>数据只有回到基线与行动，<br>才可能有意义。</h2><p>单次读数容易制造焦虑。概念因此更关注个体长期变化、可解释的提醒，以及把观察带入专业咨询的下一步。</p></div>
+      <div class="folio"><span>02 / 服务系统</span></div>
+      <div class="mechanism-grid"><h2>数据只有回到基线与行动，才可能有意义。</h2><p>单次读数容易制造焦虑。概念因此更关注个体长期变化、可解释的提醒，以及把观察带入专业咨询的下一步。</p></div>
       <div class="model-row">
-        <article><span>Observe</span><strong>Everyday behaviour</strong><p>活动、声音与习惯只是线索，不是诊断。</p></article>
-        <article><span>Compare</span><strong>Personal baseline</strong><p>变化相对个体历史被理解，而不是套用统一标准。</p></article>
-        <article><span>Act</span><strong>Review or seek care</strong><p>界面帮助回顾和沟通，不给出虚假的医疗确定性。</p></article>
+        <article><span>观察</span><strong>日常行为</strong><p>活动、声音与习惯只是线索，不是诊断。</p></article>
+        <article><span>对比</span><strong>个人参考值</strong><p>变化相对个体历史被理解，而不是套用统一标准。</p></article>
+        <article><span>行动</span><strong>回顾记录与咨询</strong><p>界面帮助回顾和沟通，不给出虚假的医疗确定性。</p></article>
       </div>
     </section>
-    <figure class="full-media"><img src="assets/portfolio-optimized/kiss-service-map.jpg" alt="Kiss Kitty 连接主人、设备、数据与医院的服务系统图" width="1800" height="1013" loading="lazy" decoding="async"><figcaption><span>Service relationship</span><span>Owner · Device · Data · Care</span></figcaption></figure>
+    <figure class="full-media"><a class="ed-zoom" href="assets/portfolio-optimized/kiss-service-map.jpg"><img src="assets/portfolio-optimized/kiss-service-map.jpg" alt="Kiss Kitty 连接主人、设备、数据与医院的服务系统图" width="1800" height="1013" loading="lazy" decoding="async"></a><figcaption><span>服务关系图</span><span>主人 · 设备 · 数据 · 诊疗</span></figcaption></figure>
     <section class="reflection" id="reflection" data-chapter="reflection">
-      <div class="eyebrow">Retrospective</div>
-      <h2>A credible direction,<br>not a validated health product.</h2>
+      <div class="folio"><span>03 / 回顾</span></div>
+      <h2>把日常观察带到就诊沟通中</h2>
       <div class="reflection-columns">
-        <div><span>What remains useful</span><p>把传感器、解释界面和专业支持看成一条服务链，并明确“提醒关注”与“给出结论”之间的边界。</p></div>
-        <div><span>What is missing</span><p>概念没有临床验证、长期设备数据或真实家庭试用，因此不把原型描述成已经改善健康结果的产品。</p></div>
+        <div><span>设计收获</span><p>把传感器、解释界面和专业支持看成一条服务链，并明确“提醒关注”与“给出结论”之间的边界。</p></div>
+        <div><span>验证范围</span><p>概念没有临床验证、长期设备数据或真实家庭试用，因此不把原型描述成已经改善健康结果的产品。</p></div>
       </div>
     </section>
-    <footer class="publication-end"><span>Archive / Academic concept</span><a href="index.html#about">Back to all projects ↑</a>
-      <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a></footer>
+    <footer class="publication-end"><a href="mailto:iamjunyan.lu@gmail.com">联系我 ↗</a>
+      <a href="#project">回到开头 ↑</a>
+      <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a href="project-tangity-tribe.html">Tangity Tribe →</a>
+    </footer>
   </main>
   <script src="project-sound-explore-studio-sidebar.js?v=phase1"></script>
 </body>

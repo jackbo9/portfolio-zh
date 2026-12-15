@@ -1,20 +1,5 @@
 #!/usr/bin/env node
-/**
- * Builds output/pdf/Junyan_Lu_CV_CN.pdf from scripts/cv/cv-cn.html.
- *
- * The Chinese CV is built from HTML rather than exported from Figma so the
- * source lives in the repo, the PDF stays small (~0.85 MB against ~3 MB) and
- * the links stay clickable.
- *
- * Correcting an earlier claim: this file used to say Figma's PDF text layer was
- * unusable for ATS parsing. That came from a single extractor (pypdf), which
- * inserts spaces between full-width CJK glyphs. pdfminer-based extraction reads
- * both the Figma export and this one cleanly, so the ATS claim was wrong and
- * must not be repeated as fact.
- *
- * Usage: node scripts/cv/build-cv-cn.mjs
- * Playwright is resolved from PLAYWRIGHT_PATH, then a few known locations.
- */
+// Run with no arguments for Chinese, or pass --en for English.
 import { createRequire } from "node:module";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
@@ -27,7 +12,7 @@ function loadPlaywright() {
   const candidates = [
     process.env.PLAYWRIGHT_PATH,
     path.join(root, "node_modules", "playwright"),
-    "/Users/ninebot/Desktop/AI\u667a\u7ed8/node_modules/playwright",
+    "playwright",
   ].filter(Boolean);
   for (const candidate of candidates) {
     try {
@@ -42,10 +27,11 @@ function loadPlaywright() {
 }
 
 const { chromium } = loadPlaywright();
-const source = path.join(root, "scripts", "cv", "cv-cn.html");
-const out = path.join(root, "output", "pdf", "Junyan_Lu_CV_CN.pdf");
+const lang = process.argv.includes("--en") ? "en" : "cn";
+const source = path.join(root, "scripts", "cv", `cv-${lang}.html`);
+const out = path.join(root, "output", "pdf", `Junyan_Lu_CV_${lang.toUpperCase()}.pdf`);
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: process.env.CV_BROWSER });
 const page = await browser.newPage();
 await page.goto(pathToFileURL(source).href, { waitUntil: "networkidle" });
 await page.evaluate(() => document.fonts.ready);
@@ -70,6 +56,10 @@ const fit = await page.evaluate(() => {
 });
 
 await page.emulateMedia({ media: "print" });
+if (fit.contentPt > fit.pagePt) {
+  await browser.close();
+  throw new Error(`CV exceeds A4 by ${fit.contentPt - fit.pagePt}pt`);
+}
 await page.pdf({
   path: out,
   format: "A4",

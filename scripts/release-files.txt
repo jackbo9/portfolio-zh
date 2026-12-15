@@ -15,6 +15,9 @@ sound-mirror-test-protocol.html
 404.html
 home-explore-porto-index.css
 home-explore-porto-index.js
+work-index.js
+work-index.css
+portfolio-edition.css
 project-sound-explore-studio-sidebar.css
 project-sound-explore-studio-sidebar.js
 robots.txt
@@ -32,6 +35,21 @@ output/pdf/Junyan_Lu_CV_EN.pdf
 output/pdf/Junyan_Lu_CV_UX_Research_CN.pdf
 output/pdf/Junyan_Lu_CV_UX_Research_EN.pdf
 
+# Self-service campaign production
+project-campaign-production.html
+project-campaign-production-en.html
+production-story.css
+production-story.js
+assets/campaign-production/cover.webp
+assets/campaign-production/menu.webp
+assets/campaign-production/focus.webp
+assets/campaign-production/longform.webp
+assets/campaign-production/source.webp
+assets/campaign-production/selection.webp
+assets/campaign-production/review.webp
+assets/campaign-production/rhythm.svg
+assets/brand/provisional/junyan-logo-128.png
+
 # AI Zhihui case
 project-ai-zhihui.html
 project-ai-zhihui-en.html
@@ -46,6 +64,7 @@ assets/ai-zhihui/poster-after-ai.jpg
 
 # YouFeed design implementation
 project-youfeed.css
+assets/youfeed/current/booth.webp
 assets/youfeed/current/home.png
 assets/youfeed/current/recording.png
 assets/youfeed/current/review.png
@@ -70,3 +89,15 @@ output/pdf/youfeed-field-guide-bilingual.pdf
 output/pdf/youfeed-field-guide-en.pdf
 output/pdf/youfeed-field-guide-zh.pdf
 output/pdf/youfeed-field-quick-reference-bilingual.pdf
+
+# Service maps
+assets/service-maps/youfeed-en-mobile.svg
+assets/service-maps/youfeed-en.svg
+assets/service-maps/youfeed-zh-mobile.svg
+assets/service-maps/youfeed-zh.svg
+assets/campaign-production/ops.mp4
+assets/campaign-production/ops-en.vtt
+assets/campaign-production/ops-zh.vtt
+assets/campaign-production/production.mp4
+assets/campaign-production/production-en.vtt
+assets/campaign-production/production-zh.vtt

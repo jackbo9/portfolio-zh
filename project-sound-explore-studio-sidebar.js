@@ -61,8 +61,11 @@ function refreshIndexLabel() {
   const current = chapterLinks.find((link) => link.classList.contains("is-active"))?.dataset.chapterLink
     || chapterLinks[0]?.dataset.chapterLink;
   const label = chapterLabel(current);
-  const text = [projectName, label].filter(Boolean).join(" \u00b7 ");
-  if (text) indexToggle.textContent = `${text} \u25be`;
+  const text = label || projectName;
+  if (text && indexToggle.textContent !== text) {
+    indexToggle.textContent = text;
+    indexToggle.setAttribute("aria-label", [projectName, text, document.documentElement.lang === "en" ? "Contents" : "目录"].join(" · "));
+  }
 }
 
 if (indexToggle && indexStack) {
@@ -110,6 +113,9 @@ function updateCurrentChapter() {
   for (const section of chapters) {
     if (section.getBoundingClientRect().top <= readingLine) current = section;
   }
+  if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+    current = chapters.at(-1);
+  }
   const key = chapterKey(current);
   chapterLinks.forEach((link) => {
     const active = link.dataset.chapterLink === key;
@@ -138,3 +144,37 @@ function updateProgress() {
 window.addEventListener("scroll", updateProgress, { passive: true });
 window.addEventListener("resize", updateProgress);
 updateProgress();
+
+// Keep the reading position, with a full-resolution link for fine detail.
+const imageLinks = [...document.querySelectorAll('.publication a[href]')]
+  .filter(link => /\.(png|jpe?g|webp)$/i.test(link.pathname));
+if (imageLinks.length && typeof HTMLDialogElement !== "undefined") {
+  const english = document.documentElement.lang === "en";
+  const viewer = document.createElement("dialog");
+  viewer.className = "proof-view";
+  viewer.setAttribute("aria-label", english ? "Image preview" : "图片预览");
+  viewer.innerHTML = '<header><span></span><a target="_blank" rel="noopener"></a><button type="button" autofocus>×</button></header><img alt="">';
+  const close = viewer.querySelector("button");
+  const full = viewer.querySelector("a");
+  const preview = viewer.querySelector("img");
+  close.setAttribute("aria-label", english ? "Close" : "关闭预览");
+  full.textContent = english ? "Open original ↗" : "查看原图 ↗";
+  close.onclick = () => viewer.close();
+  viewer.addEventListener("click", event => {
+    if (event.target === viewer) viewer.close();
+  });
+  document.body.append(viewer);
+  for (const link of imageLinks) {
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
+      event.preventDefault();
+      const image = link.querySelector("img") || link.closest("figure")?.querySelector("img");
+      const label = image?.alt || link.textContent.replace("↗", "").trim();
+      viewer.querySelector("span").textContent = label;
+      preview.alt = label;
+      preview.src = full.href = link.href;
+      viewer.showModal();
+    });
+  }
+}

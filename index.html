@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="陆俊彦的产品与体验设计作品集：从研究与真实场景出发，把复杂关系转化为清晰判断和可运行的产品。">
+  <meta name="description" content="陆俊彦的产品与体验设计作品集：从产品定义到上线，设计 AI 产品与业务工具。">
   <meta name="theme-color" content="#f3f3f1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Junyan Lu Portfolio">
   <meta property="og:title" content="陆俊彦 — Product &amp; Experience Designer">
-  <meta property="og:description" content="从研究与真实场景出发，把复杂关系转化为清晰判断和可运行的产品。">
+  <meta property="og:description" content="从产品定义到上线，设计 AI 产品与业务工具。">
   <meta property="og:url" content="https://jackbo9.github.io/portfolio-zh/">
   <meta property="og:image" content="https://jackbo9.github.io/portfolio-zh/assets/portfolio-share.jpg">
   <meta property="og:locale" content="zh_CN">
@@ -19,305 +19,92 @@
   <link rel="alternate" hreflang="zh-CN" href="https://jackbo9.github.io/portfolio-zh/">
   <link rel="alternate" hreflang="en" href="https://jackbo9.github.io/portfolio-zh/index-en.html">
   <link rel="alternate" hreflang="x-default" href="https://jackbo9.github.io/portfolio-zh/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home-explore-porto-index.css?v=phase1-release">
+  <link rel="stylesheet" href="portfolio-edition.css">
+  <link rel="stylesheet" href="work-index.css">
 </head>
-<body>
-  <a class="skip-link" href="#viewer">跳到当前内容</a>
-  <div class="index-utility"><a href="mailto:iamjunyan.lu@gmail.com">Email</a><a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a></div>
-
-  <aside class="long-index" aria-label="作品集索引与联系信息">
-    <header class="index-header">
-      <a class="brand-link" href="index.html" aria-label="返回 About">
-        <img src="assets/brand/provisional/junyan-logo-128.png" alt="" width="128" height="80" decoding="async">
-        <span>JUNYAN LU</span>
-      </a>
-      <div><span>AI Product Designer</span><span>Shanghai / Milan</span></div>
-      <p><i aria-hidden="true"></i> Available for opportunities</p>
-      <a class="language-switch" href="index-en.html" lang="en" hreflang="en">EN</a>
+<body id="about">
+  <a class="skip" href="#viewer">跳到作品</a>
+  <aside class="directory">
+    <header>
+      <a class="author" href="#about">JUNYAN LU</a>
+      <a class="language-switch" href="index-en.html" hreflang="en">EN</a>
+      <a class="pocket" href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <button class="pocket" type="button" aria-controls="project-list" aria-expanded="false">目录 <i></i></button>
     </header>
-
-    <nav class="index-list" aria-label="作品集索引">
-      <button class="index-card is-active" type="button" data-view-target="about" aria-pressed="true">
-        <span class="index-card__summary">
-          <span>About</span>
-          <small>Research, systems and making</small>
-        </span>
-        <span class="index-card__details">
-          <span class="detail-label">About / Junyan Lu</span>
-          <strong>研究告诉我什么值得做，原型告诉我漏掉了什么。</strong>
-          <span class="detail-copy">产品与体验设计师<br>复杂工作流、内部工具与原型验证</span>
-          <span class="detail-meta"><i>Location</i><b>Shanghai / Milan</b><i>Practice</i><b>Research ↔ Prototype</b></span>
-          <span class="detail-link">Explore the practice line ↗</span>
-        </span>
-      </button>
-
-      <button class="index-card" type="button" data-view-target="zhihui" aria-pressed="false"><span class="index-card__summary"><strong>AI智绘</strong><small>Business, brand rules and AI workflow</small></span><span class="index-card__details"><span class="detail-label">Primary case / 01</span><strong>AI智绘</strong><span class="detail-copy">把活动需求变成可确认、可交付的品牌物料。单张制作实测约 10 分钟。</span><span class="detail-meta"><i>Context</i><b>Segway-Ninebot</b><i>Role</i><b>Product design &amp; build</b><i>Status</i><b>Deployed demo</b></span><span class="detail-link">查看产品流程与设计决定 →</span></span></button>
-      <button class="index-card" type="button" data-view-target="youfeed" aria-pressed="false">
-        <span class="index-card__summary"><strong>YouFeed</strong><small>Real-world feedback, kept in context</small></span>
-        <span class="index-card__details">
-          <span class="detail-label">Primary case / 02</span>
-          <strong>YouFeed</strong>
-          <span class="detail-copy">为 Giacomini 展会连接实体入口、手机界面与工作人员引导。</span>
-          <span class="detail-meta"><i>Year</i><b>2025</b><i>Role</i><b>Interaction, UI, NFC &amp; staff guidance</b><i>Evidence</i><b>1,000+ project responses</b></span>
-          <span class="detail-link">Read evidence and decisions →</span>
-        </span>
-      </button>
-
-      <button class="index-card" type="button" data-view-target="sound" aria-pressed="false">
-        <span class="index-card__summary"><strong>Sound Mirror</strong><small>Eight choices become a music portrait</small></span>
-        <span class="index-card__details">
-          <span class="detail-label">Primary case / 03</span>
-          <strong>Sound Mirror</strong>
-          <span class="detail-copy">用八次具体的音乐选择，生成一张可解释的审美人格画像。</span>
-          <span class="detail-meta"><i>Year</i><b>2026</b><i>Role</i><b>Concept, interaction &amp; build</b><i>Status</i><b>Live v1.0 · testing pending</b></span>
-          <span class="detail-link">View product, versions and test plan →</span>
-        </span>
-      </button>
-
-      <button class="index-card index-card--topic" type="button" data-view-target="research" aria-pressed="false">
-        <span class="index-card__summary"><strong>Promap + UniPlus</strong><small>Two supporting decision chains</small></span>
-        <span class="index-card__details">
-          <span class="detail-label">Supporting cases / 04–05</span>
-          <strong>From evidence to structure.</strong>
-          <span class="detail-copy">Promap 说明研究如何改变产品方向；UniPlus 说明复杂关系如何变成平台结构。</span>
-          <span class="detail-meta"><i>Cases</i><b>Promap + UniPlus</b><i>Focus</i><b>Research decisions + system IA</b></span>
-          <span class="detail-link">Open the decision dossier →</span>
-        </span>
-      </button>
-
-      <button class="index-card index-card--lab" type="button" data-view-target="caffeine" aria-pressed="false">
-        <span class="index-card__summary"><strong>Lab / Caffeine Check</strong><small>Live utility · validation boundary</small></span>
-        <span class="index-card__details">
-          <span class="detail-label">Lab / working product</span>
-          <strong>Caffeine Check</strong>
-          <span class="detail-copy">一个已上线的日常判断工具；连续使用、规则边界与健康语境仍待验证。</span>
-          <span class="detail-meta"><i>Year</i><b>2026</b><i>Role</i><b>Product design &amp; build</b><i>Status</i><b>Live lab</b></span>
-          <span class="detail-link">Inspect the live lab ↗</span>
-        </span>
-      </button>
-
-      <div class="archive-block">
-        <span>Archive</span>
-        <a href="project-kiss-kitty.html">Kiss Kitty ↗</a>
-        <a href="project-tangity-tribe.html">Tangity Tribe ↗</a>
-      </div>
+    <div class="bio">
+      <strong>产品与体验设计师</strong>
+      <p>AI 产品与内部工具</p>
+      <p>Shanghai / Milan</p>
+      <a class="available" href="mailto:iamjunyan.lu@gmail.com">开放工作机会</a>
+    </div>
+    <nav id="project-list" aria-label="作品索引">
+      <a data-project="about" href="#about"><span>00</span>关于我</a>
+      <a data-project="zhihui" href="project-campaign-production.html"><span>01</span>九号 · 物料自助平台</a>
+      <a data-project="youfeed" href="project-youfeed.html"><span>02</span>YouFeed</a>
+      <a data-project="sound" href="project-sound-explore-studio-sidebar.html"><span>03</span>Sound Mirror</a>
+      <a data-project="research" href="project-research-systems.html"><span>04</span>Promap + UniPlus</a>
+      <a data-project="caffeine" href="project-caffeine-check.html"><span>05</span>Caffeine Check</a>
+      <a href="#practice"><span>↳</span>我的工作方式</a>
+      <a href="#archive"><span>↳</span>项目归档</a>
     </nav>
-
-    <footer class="index-footer">
-      <a href="mailto:iamjunyan.lu@gmail.com">Email</a>
-      <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a>
-      <span>2026</span>
-    </footer>
+    <footer><a href="mailto:iamjunyan.lu@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/junyan-lu-555b57255/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener">CV ↗</a></footer>
   </aside>
-
-  <main class="viewer" id="viewer">
-    <section class="view is-active practice-view" data-view-panel="about" data-practice-state="between">
-      <header class="practice-intro">
-        <span>About</span>
-        <h1>把业务需求、AI 能力和人的判断，组织成可运行的产品流程。</h1>
-        <p>聚焦复杂工作流、内部工具与 AI 产品；从研究到可运行原型。</p>
-      </header>
-
-      <nav class="case-entry" aria-label="主要案例入口">
-        <a class="case-entry__item" href="project-ai-zhihui.html">
-          <img class="case-entry__thumb" src="assets/ai-zhihui/step-input.png" alt="AI智绘工作台上的活动信息与实时预览" width="1440" height="1080" loading="lazy" decoding="async">
-          <span class="case-entry__body">
-            <span class="case-entry__label">01 / Primary case</span>
-            <strong>AI智绘</strong>
-            <span class="case-entry__q">行政活动物料怎样在品牌规则内快速产出？</span>
-            <span class="case-entry__role">我做的：流程设计 · 人机分工 · 全栈 Demo</span>
-          </span>
-        </a>
-        <a class="case-entry__item" href="project-youfeed.html">
-          <img class="case-entry__thumb" src="assets/portfolio-optimized/youfeed-booth.jpg" alt="YouFeed 展会现场的展位与 NFC 反馈触点" width="1600" height="893" loading="lazy" decoding="async">
-          <span class="case-entry__body">
-            <span class="case-entry__label">02 / Primary case</span>
-            <strong>YouFeed</strong>
-            <span class="case-entry__q">怎样让展会现场的体验成为可被表达的反馈？</span>
-            <span class="case-entry__role">我参与的：交互与界面 · NFC 物料 · 工作人员指南</span>
-          </span>
-        </a>
-        <a class="case-entry__item case-entry__item--quiet" href="project-sound-explore-studio-sidebar.html">
-          <img class="case-entry__thumb" src="assets/sound-mirror/latest-welcome-desktop.png" alt="Sound Mirror 欢迎页" width="1280" height="800" loading="lazy" decoding="async">
-          <span class="case-entry__body">
-            <span class="case-entry__label">03 / Further evidence</span>
-            <strong>Sound Mirror</strong>
-            <span class="case-entry__q">确定性评分与 AI 表达，边界划在哪里？</span>
-            <span class="case-entry__role">我做的：概念 · 交互 · 构建</span>
-          </span>
-        </a>
-      </nav>
-
-      <p class="case-hint">AI 工作流看 AI智绘；现场服务与反馈看 YouFeed。</p>
-
-      <section class="practice-block" aria-labelledby="practice-mode-title">
-        <h2 class="practice-block__title" id="practice-mode-title">我的工作方式</h2>
-        <div class="practice-axis" aria-label="在研究与构建之间探索我的工作方式">
-        <div class="practice-axis__head">
-          <button type="button" class="practice-pole" data-practice-value="0">
-            <strong>研究</strong><span>Research</span>
-          </button>
-          <span class="practice-axis__hint" aria-hidden="true">drag</span>
-          <button type="button" class="practice-pole practice-pole--right" data-practice-value="2">
-            <strong>构建</strong><span>Making</span>
-          </button>
-        </div>
-
-        <div class="practice-range">
-          <input id="practice-balance" type="range" min="0" max="2" value="1" step="0.01"
-            aria-label="工作方式侧重：研究、两者之间或构建"
-            aria-valuetext="研究与构建之间">
-        </div>
-
-        <div class="practice-evidence">
-          <a class="evidence-piece evidence-piece--research" href="project-youfeed.html" data-evidence-piece="research">
-            <figure>
-              <div class="evidence-visual">
-                <div class="evidence-symbol" aria-hidden="true">
-                  <svg viewBox="0 0 120 120" focusable="false">
-                    <circle cx="60" cy="60" r="42"></circle>
-                    <path d="M37 67c13-17 33-25 49-17M42 76c10-12 25-17 37-11M50 84c6-6 14-8 20-5"></path>
-                  </svg>
-                  <span>NFC / 01</span>
-                </div>
-                <img class="evidence-layer evidence-layer--detail" src="assets/youfeed/current/recording.png" alt="YouFeed 语音反馈界面" width="390" height="844" decoding="async">
-                <img class="evidence-layer evidence-layer--scene" src="assets/portfolio-optimized/youfeed-booth.jpg" alt="YouFeed 展会现场的展位与反馈触点" width="1600" height="893" decoding="async">
-                <span class="evidence-depth" data-evidence-depth="research">Interface</span>
-              </div>
-              <figcaption><strong>YouFeed</strong><span>真实场景让系统关系变得可见。</span></figcaption>
-            </figure>
-          </a>
-
-          <article class="practice-statement" aria-live="polite">
-            <p data-practice-copy>研究告诉我什么值得做，原型告诉我漏掉了什么。</p>
-            <small data-practice-note>我在两边往返，直到抽象判断变成可感知的体验。</small>
-          </article>
-
-          <a class="evidence-piece evidence-piece--making" href="project-ai-zhihui.html" data-evidence-piece="making">
-            <figure>
-              <div class="evidence-visual">
-                <div class="evidence-symbol evidence-symbol--sound" aria-hidden="true">
-                  <svg viewBox="0 0 120 120" focusable="false">
-                    <circle cx="60" cy="60" r="42"></circle>
-                    <circle cx="60" cy="60" r="20"></circle>
-                    <path d="M60 8v16M60 96v16M8 60h16M96 60h16"></path>
-                  </svg>
-                  <span>WORKFLOW / 03</span>
-                </div>
-                <img class="evidence-layer evidence-layer--detail" src="assets/ai-zhihui/step-input.png" alt="AI智绘 文案与预览演练界面" width="1440" height="1080" decoding="async">
-                <img class="evidence-layer evidence-layer--scene" src="assets/ai-zhihui/poster-output.png" alt="AI智绘 经受控模板排版后的成品海报" width="1080" height="1920" decoding="async">
-                <span class="evidence-depth" data-evidence-depth="making">Interface</span>
-              </div>
-              <figcaption><strong>AI智绘</strong><span>把业务与设计规则做成可运行的流程。</span></figcaption>
-            </figure>
-          </a>
-        </div>
-      </div>
-      </section>
-
-      <section class="about-more" aria-labelledby="about-context-title">
-        <div class="about-more__intro">
-          <span>Selected contexts</span>
-          <h2 id="about-context-title">研究、服务系统与产品构建不是三组技能，而是一条连续的工作路径。</h2>
-        </div>
-        <div class="context-index">
-          <article><span>01 / Current</span><strong>Segway-Ninebot</strong><p>自 2026 年 5 月从事用户研究与内部工具探索。在 AI智绘中，将行政业务与品牌规范转成可运行的 AI 产品。<a href="project-ai-zhihui.html">查看 AI智绘 →</a></p></article>
-          <article><span>02 / Real-world</span><strong>DI Works</strong><p>在展会场景里连接线下触点、移动体验与可分析的反馈。</p></article>
-          <article><span>03 / Research</span><strong>Promap × Bosch</strong><p>把访谈、画像和旅程中的信号转成 MVP 与路线图判断。</p></article>
-        </div>
-        <div class="about-contact" id="contact">
-          <p>目前开放 AI 产品设计 / 产品与体验设计相关机会。</p>
-          <a href="mailto:iamjunyan.lu@gmail.com">iamjunyan.lu@gmail.com ↗</a>
-          <a href="https://www.linkedin.com/in/junyan-lu-555b57255/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener noreferrer">CV（PDF）↗</a>
-        </div>
-      </section>
-
-      <footer class="practice-footer">
-        <div>
-          <span>Practice index</span>
-          <p>严谨 <i aria-hidden="true">↔</i> 好奇</p>
-        </div>
-        <a data-practice-link href="project-ai-zhihui.html">See this thinking in AI智绘 →</a>
-      </footer>
+  <main id="viewer" tabindex="-1">
+    <section class="intro">
+      <div class="folio"><span>陆俊彦　/　产品与体验设计</span><span>Portfolio　2026</span></div>
+      <h1>我设计 AI 产品与业务工具，<br>从定义问题到产品上线<em>.</em></h1>
+      <p>我关注复杂流程中需要人来判断的那一步。在九号，我让业务团队自己核对报价、批量出图。在 DI Works，我让观众留下的反馈能对上具体展品。</p>
     </section>
-
-    <section class="view" data-view-panel="zhihui" hidden><figure class="view-hero"><img src="assets/ai-zhihui/step-input.png" width="1440" height="1080" alt="AI智绘演示数据填写与预览界面" loading="lazy" decoding="async"><figcaption>当前产品界面的演示数据演练 · 点击案例了解实际输出与设计决策</figcaption></figure><div class="project-info"><div><span>Segway-Ninebot / Enterprise AI workflow / 2026</span><h2>把活动需求变成可确认、可交付的品牌物料。</h2></div><p>在九号的 AI 设计组工作中，我把行政业务需求与品牌规范转成可操作的生成流程，并借助 AI 完成全栈 Demo。单张制作实测约 10 分钟（对比原 60 分钟基线）。</p><p class="project-info__note">初步实测 · 样本与计时口径待补充，不作为已兑现节省。</p><dl><div><dt>Role</dt><dd>产品与交互设计、AI 辅助全栈实现</dd></div><div><dt>Status</dt><dd>已部署 Demo · 已有初步制作计时</dd></div></dl><div class="project-actions"><a href="project-ai-zhihui.html">阅读案例 →</a></div></div></section>
-    <section class="view" data-view-panel="sound" hidden>
-      <figure class="view-hero">
-        <img src="assets/sound-mirror/latest-welcome-desktop.png" alt="Sound Mirror 最新欢迎页" width="1280" height="800" loading="lazy" decoding="async">
-      </figure>
-      <div class="project-info">
-        <div><span>Sound Mirror / Live product / 2026</span><h2>Music taste as a decision, not a questionnaire.</h2></div>
-        <p>用户不用描述抽象的自己，而是在八组具体声音之间凭直觉选择；结果被转成 Energy、Mood 与 Structure 三条坐标，以及一张可解释、可保存的音乐人格画像。</p>
-        <dl><div><dt>Role</dt><dd>Concept, interaction, visual &amp; build</dd></div><div><dt>Status</dt><dd>Live v1.0</dd></div></dl>
-        <div class="project-actions">
-          <a href="project-sound-explore-studio-sidebar.html">阅读项目 →</a>
-          <a href="https://sound-mirror-app.vercel.app/" target="_blank" rel="noopener noreferrer">打开线上产品 ↗</a>
-        </div>
+    <section class="selected" aria-label="精选项目">
+      <a class="work" id="zhihui" href="project-campaign-production.html">
+        <div class="cover ninebot-tool"><img src="assets/campaign-production/cover.webp" width="1440" height="838" alt="九号物料自助平台的社区长图编辑器"></div>
+        <div class="folio"><span>01　/　Segway-Ninebot</span><span>2026</span></div>
+        <h2>九号 · 物料自助平台</h2>
+        <p>让运营自主编辑社区长图，让电商按渠道批量制作直播贴片。</p>
+        <small>平台负责人 · 产品设计与前端实现</small>
+      </a>
+      <a class="work" id="youfeed" href="project-youfeed.html">
+        <div class="cover exhibition" aria-hidden="true"><img src="assets/youfeed/current/booth.webp" width="1672" height="941" alt=""></div>
+        <div class="folio"><span>02　/　DI Works</span><span>2025</span></div>
+        <h2>YouFeed</h2>
+        <p>把 NFC 入口、手机页面和工作人员提问串起来，让每条反馈都能对上具体的展品或场景。</p>
+        <small>跨触点服务设计 · 法兰克福 ISH 展会</small>
+      </a>
+    </section>
+    <section aria-label="更多项目" class="extras">
+      <a id="sound" class="row" href="project-sound-explore-studio-sidebar.html">
+        <div class="thumb"><img src="assets/sound-mirror/latest-welcome-desktop.png" loading="lazy" alt=""></div>
+        <div><div class="folio">03　/　独立产品</div><h2>Sound Mirror</h2>
+        <p>听八组音乐，看看哪些选择决定了你的画像。</p></div>
+      </a>
+      <a id="research" class="row" href="project-research-systems.html">
+        <div class="thumb"><img src="assets/portfolio-optimized/intern-interviews.jpg" loading="lazy" alt=""></div>
+        <div><div class="folio">04　/　研究与服务系统</div><h2>Promap + UniPlus</h2>
+        <p>从职业阶段的差异到多角色的服务流程，研究如何改变产品方向？</p></div>
+      </a>
+      <a id="caffeine" class="row" href="project-caffeine-check.html">
+        <div class="thumb lab" aria-hidden="true">Caffeine<br>Check</div>
+        <div><div class="folio">05　/　个人实验</div><h2>Caffeine Check</h2>
+        <p>记录一杯饮品，看看它如何改变今天的咖啡因估算。</p></div>
+      </a>
+    </section>
+    <section id="practice">
+      <div class="folio"><span>我的工作方式</span><span>拖动切换　↔</span></div>
+      <div class="poles"><button type="button" data-step="0">研究</button><button type="button" data-step="2">构建</button></div>
+      <input id="practice-balance" type="range" min="0" max="2" value="1" aria-label="研究、设计与构建">
+      <div class="observations" aria-live="polite">
+        <a href="project-campaign-production.html#rules" hidden><small>01　/　九号 · 需求复盘</small><h2>需求写的是 E2 Pro，链接却指向 F2。</h2><p>把需求原文留在预览旁，方便经办人核对车型、价格和渠道。 →</p></a>
+        <a href="project-youfeed.html#field-guide"><small>02　/　YouFeed · 现场引导</small><h2>观众想评价演讲，手机上却是产品怎么办？</h2><p>工作人员先核对场次和页面，再邀请观众评价。 →</p></a>
+        <a href="project-campaign-production.html#delivery" hidden><small>03　/　九号 · 交付流程</small><h2>图已经领走，改价后怎么办？</h2><p>退回时停止旧版下载，在原单保留两版成品和修改意见。 →</p></a>
       </div>
     </section>
-
-    <section class="view" data-view-panel="caffeine" hidden>
-      <div class="caffeine-preview">
-        <div class="caffeine-preview__meta"><span>Live browser utility</span><span>2026</span></div>
-        <div class="caffeine-preview__title"><strong>Caffeine<br>Check</strong><span>One daily question,<br>made specific to today.</span></div>
-        <a href="https://jackbo9.github.io/caffeine-check/" target="_blank" rel="noopener noreferrer">Open live product ↗</a>
-      </div>
-      <div class="project-info">
-        <div><span>Caffeine Check / Live Lab / 2026</span><h2>How much is too much today?</h2></div>
-        <p>围绕一个每天都会发生的判断，把个人资料、当日摄入和时间状态组织成即时参考；用户可以自然地记下一杯饮品，并看到它如何改变当天余量。</p>
-        <dl><div><dt>Role</dt><dd>Product design &amp; AI-assisted build</dd></div><div><dt>Status</dt><dd>Live Lab · longitudinal validation pending</dd></div></dl>
-        <div class="project-actions">
-          <a href="project-caffeine-check.html">阅读项目 →</a>
-          <a href="https://jackbo9.github.io/caffeine-check/" target="_blank" rel="noopener noreferrer">打开线上产品 ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="view" data-view-panel="youfeed" hidden>
-      <figure class="view-hero view-hero--youfeed">
-        <img src="assets/portfolio-optimized/youfeed-booth.jpg" alt="YouFeed 展会现场的展位与反馈触点" width="1600" height="893" loading="lazy" decoding="async">
-      </figure>
-      <div class="project-info">
-        <div><span>YouFeed / Real-world case / 2025</span><h2>让展会现场的体验，成为可被表达的反馈。</h2></div>
-        <p>在 Giacomini 展会项目中，我参与 YouFeed 交互、界面、NFC 配套物料与工作人员指南设计，连接实体入口、手机反馈与现场引导。项目实际部署累计收集 1,000+ 条反馈，为团队项目成果。</p>
-        <dl><div><dt>Context</dt><dd>DI Works · ISH Frankfurt</dd></div><div><dt>Role</dt><dd>Interaction, UI, NFC &amp; staff guidance</dd></div></dl>
-        <div class="project-actions">
-          <a href="project-youfeed.html">阅读案例 →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="view dossier-view" data-view-panel="research" hidden>
-      <header class="dossier-intro">
-        <span>Research &amp; Systems / Paired dossier</span>
-        <h2>研究的价值不在材料数量，<br>而在它改变了什么判断。</h2>
-        <p>Promap 与 UniPlus 被放在一起，不是因为它们都发生在学生时期，而是因为它们证明了同一条能力链：从人的经验里提炼结构，再把结构变成产品或服务方向。</p>
-      </header>
-
-      <div class="dossier-chapters">
-        <article>
-          <a href="project-research-systems.html#promap"><img src="assets/portfolio-optimized/intern-interviews.jpg" alt="Promap 用户访谈与研究材料" width="1800" height="1013" loading="lazy" decoding="async"></a>
-          <div><span>Chapter 01 / Research to direction</span><h2>Promap</h2><p>从访谈、职业阶段与旅程差异中建立画像策略，并把洞察收敛为 MVP 与产品路线图。</p><a href="project-research-systems.html#promap">阅读 Promap →</a></div>
-        </article>
-        <article>
-          <a href="project-research-systems.html#uniplus"><img src="assets/portfolio-optimized/service-ecosystem.jpg" alt="UniPlus 服务生态系统关系图" width="1800" height="1013" loading="lazy" decoding="async"></a>
-          <div><span>Chapter 02 / Structure to experience</span><h2>UniPlus</h2><p>面对多角色、多模块的平台关系，以信息架构和工作流把服务生态转成可理解的产品结构。</p><a href="project-research-systems.html#uniplus">阅读 UniPlus →</a></div>
-        </article>
-      </div>
-
-      <footer class="dossier-footer">
-        <span>Shared practice</span>
-        <p>Observe → Frame → Structure → Prototype → Learn</p>
-        <a href="project-research-systems.html">阅读合并专题 →</a>
-      </footer>
-    </section>
+    <div id="archive"><span>归档</span><a href="project-kiss-kitty.html">Kiss Kitty →</a><a href="project-tangity-tribe.html">Tangity Tribe →</a></div>
+    <footer id="contact">
+      <a href="mailto:iamjunyan.lu@gmail.com">iamjunyan.lu@gmail.com ↗</a>
+      <a href="https://www.linkedin.com/in/junyan-lu-555b57255/">LinkedIn ↗</a>
+      <a href="output/pdf/Junyan_Lu_CV_CN.pdf">CV ↗</a><a href="#about">回到顶部 ↑</a>
+    </footer>
   </main>
-
-  <script src="home-explore-porto-index.js?v=phase1"></script>
+  <script src="work-index.js"></script>
 </body>
 </html>

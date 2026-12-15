@@ -8,6 +8,8 @@ const baseUrl = "https://jackbo9.github.io/portfolio-zh/";
 const pages = [
   "index.html",
   "index-en.html",
+  "project-campaign-production.html",
+  "project-campaign-production-en.html",
   "project-ai-zhihui.html",
   "project-ai-zhihui-en.html",
   "project-youfeed.html",
@@ -27,6 +29,7 @@ const visualPages = pages.filter((page) => page !== "404.html");
 
 const bilingualPairs = [
   ["index.html", "index-en.html"],
+  ["project-campaign-production.html", "project-campaign-production-en.html"],
   ["project-ai-zhihui.html", "project-ai-zhihui-en.html"],
   ["project-youfeed.html", "project-youfeed-en.html"],
   ["project-sound-explore-studio-sidebar.html", "project-sound-explore-studio-sidebar-en.html"],

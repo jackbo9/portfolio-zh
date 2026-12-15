@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Caffeine Check 项目：把个人资料、当天摄入和时间状态组织成可以行动的咖啡因参考。">
+  <meta name="description" content="Caffeine Check · 记录今天喝过的饮品，估算睡前可能仍在体内的咖啡因。">
   <meta name="theme-color" content="#f2f2ef">
   <title>Caffeine Check — 陆俊彦作品集</title>
   <link rel="canonical" href="https://jackbo9.github.io/portfolio-zh/project-caffeine-check.html">
@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="project-sound-explore-studio-sidebar.css?v=phase1-release">
+  <link rel="stylesheet" href="portfolio-edition.css">
 </head>
 <body>
   <a class="skip-link" href="#project">跳到项目内容</a>
@@ -22,98 +23,70 @@
 
   <aside class="studio-index">
     <div class="index-top">
-      <a class="all-projects" href="index.html#caffeine">← All projects</a>
+      <a class="all-projects" href="index.html#caffeine">← 所有项目</a>
       <a class="language-switch" href="project-caffeine-check-en.html" lang="en" hreflang="en">EN</a>
-      <button class="index-toggle" type="button" aria-expanded="false" data-index-toggle>Project info</button>
+      <button class="index-toggle" type="button" aria-expanded="false" data-index-toggle>项目目录</button>
     </div>
 
     <div class="studio-mark">
       <a href="index.html#about">JUNYAN LU</a>
-      <p>Product designer connecting<br>research, systems and running code.</p>
+      <p>产品与体验设计师</p>
     </div>
 
     <div class="index-stack" data-index-stack>
-      <article class="project-card is-current">
-        <span>Lab / live utility</span>
-        <h1>Caffeine Check</h1>
-        <p>把“今天还能喝多少”从泛化建议变成与个人资料和当天记录有关的即时判断。</p>
-        <dl>
-          <div><dt>Year</dt><dd>2026</dd></div>
-          <div><dt>Type</dt><dd>Independent live lab</dd></div>
-          <div><dt>Role</dt><dd>Product design &amp; build</dd></div>
-          <div><dt>Status</dt><dd>Longitudinal validation pending</dd></div>
-        </dl>
-        <a class="live-link" href="https://jackbo9.github.io/caffeine-check/" target="_blank" rel="noopener noreferrer">Open live product ↗</a>
+      <article class="project-card is-current"><span>05 / 独立工具 · 2026</span><h1>Caffeine Check</h1><p>记录今天喝过的饮品，估算睡前可能仍在体内的咖啡因。</p><dl><div><dt>职责</dt><dd>产品设计与开发</dd></div><div><dt>状态</dt><dd>已上线 · 浏览器工具</dd></div></dl>
+        <a class="live-link" href="https://jackbo9.github.io/caffeine-check/" target="_blank" rel="noopener noreferrer">体验 Caffeine Check ↗</a>
       </article>
 
-      <nav class="chapter-list" aria-label="项目章节">
-        <a href="#project" data-chapter-link="project"><span>01</span>Overview</a>
-        <a href="#flow" data-chapter-link="flow"><span>02</span>Flow</a><a href="#mechanism" data-chapter-link="mechanism"><span>03</span>Logic</a>
-        <a href="#decisions" data-chapter-link="decisions"><span>04</span>Decisions</a>
-        <a href="#reflection" data-chapter-link="reflection"><span>05</span>Reflection</a>
+      <nav class="chapter-list" aria-label="案例章节">
+        <a href="#project" data-chapter-link="project"><span>01</span>产品概览</a>
+        <a href="#flow" data-chapter-link="flow"><span>02</span>记录饮品</a>
+        <a href="#mechanism" data-chapter-link="mechanism"><span>03</span>估算逻辑</a>
+        <a href="#decisions" data-chapter-link="decisions"><span>04</span>设计取舍</a>
+        <a href="#reflection" data-chapter-link="reflection"><span>05</span>产品成果</a>
       </nav>
 
-      <a class="next-project" href="index.html#about">
-        <span>Complete the loop</span>
-        <strong>About →</strong>
-      </a>
+      <a class="next-project" href="index.html#about"><span>返回</span><strong>作品首页 →</strong></a>
     </div>
   </aside>
 
-  <main class="publication" id="project">
-    <header class="product-title-hero">
-        <span>Live Lab / Browser-based / 2026</span>
-      <h2>Caffeine<br>Check</h2>
-      <div>
-        <p>One daily question,<br>made specific to today.</p>
-        <a href="https://jackbo9.github.io/caffeine-check/" target="_blank" rel="noopener noreferrer">Open live product ↗</a><img class="caffeine-hero-shot" src="assets/caffeine-check/step-3-day.png" alt="Caffeine Check 实际运行画面：当天曲线与睡前仍可能活跃的量" width="780" height="1120" loading="eager" decoding="async">
-      </div>
-    </header>
+  <main class="publication edition ed-caffeine" id="project">
+
 
     <section class="opening" data-chapter="project">
-      <div class="eyebrow">30-second overview</div>
-      <h2>A useful answer depends<br>on what happened today.</h2>
-      <div class="opening-copy">
-        <p>咖啡因建议经常停留在统一上限，但用户真正面对的是一个更具体的问题：以我的情况、现在的时间和今天已经喝过的东西，我还适合再喝一杯吗？</p>
-        <p>Caffeine Check 把个人资料、当日记录与饮品估算放在同一条判断链里。它不替用户做医疗决定，而是把分散信息整理成一条可理解、可继续修正的参考。</p>
-      </div>
+      <div class="folio"><span>01 / 产品概览</span></div>
+      <h2>今天喝的几杯咖啡，到了睡前还剩多少？</h2>
+      <div class="opening-copy"><p>我把饮品记录和睡前估算放在同一页。用户可以核对杯型和估算区间，改动一杯记录，看看当天曲线如何变化。估算仅供参考。</p></div><figure class="ed-shot"><a class="ed-zoom" href="assets/caffeine-check/step-3-day.png"><img class="caffeine-hero-shot" src="assets/caffeine-check/step-3-day.png" alt="Caffeine Check 实际运行画面：当天曲线与睡前仍可能活跃的量" width="780" height="1120" loading="eager" decoding="async"></a></figure>
     </section>
 
-    <section class="mechanism" id="flow" data-chapter="flow"><div class="eyebrow">What the product actually does</div><div class="mechanism-grid"><h2>输入一杯，确认识别，<br>再看它怎样改变今晚。</h2><p>三步都在同一页完成：写下或选择一杯饮品、核对系统识别到的名称与估算区间、再把它加进当天曲线。识别错了可以改；已记进当天的饮品也可以移除。核心计算不依赖模型是否可用。</p></div><div class="caffeine-flow"><figure><img src="assets/caffeine-check/step-1-entry.png" alt="Caffeine Check 的输入步骤：描述一杯饮品并可选择参考" width="780" height="940" loading="lazy" decoding="async"><figcaption><b>01 / 输入一杯</b>描述或选择一杯饮品。</figcaption></figure><figure><img src="assets/caffeine-check/step-2-interpret.png" alt="Caffeine Check 返回识别到的饮品与估算区间，确认后才生效" width="780" height="940" loading="lazy" decoding="async"><figcaption><b>02 / 确认识别</b>系统给出识别到的饮品与估算区间，确认后才进入曲线。</figcaption></figure><figure><img src="assets/caffeine-check/step-3-day.png" alt="Caffeine Check 当天状态：当前活跃量、当天累计与睡前预测" width="780" height="1120" loading="lazy" decoding="async"><figcaption><b>03 / 当天状态</b>加入后看到当前活跃量与睡前仍可能活跃的量。</figcaption></figure></div></section>
+    <section class="mechanism" id="flow" data-chapter="flow"><div class="folio"><span>02 / 记录饮品</span></div><div class="mechanism-grid"><h2>输入一杯，确认识别，再看它怎样改变今晚。</h2><p>三步都在同一页完成：写下或选择一杯饮品、核对系统识别到的名称与估算区间、再把它加进当天曲线。识别错了可以改；已记进当天的饮品也可以移除。核心计算不依赖模型是否可用。</p></div><div class="caffeine-flow"><figure><a class="ed-zoom" href="assets/caffeine-check/step-1-entry.png"><img src="assets/caffeine-check/step-1-entry.png" alt="Caffeine Check 的输入步骤：描述一杯饮品并可选择参考" width="780" height="940" loading="lazy" decoding="async"></a><figcaption><b>01 / 输入一杯</b>描述或选择一杯饮品。</figcaption></figure><figure><a class="ed-zoom" href="assets/caffeine-check/step-2-interpret.png"><img src="assets/caffeine-check/step-2-interpret.png" alt="Caffeine Check 返回识别到的饮品与估算区间，确认后才生效" width="780" height="940" loading="lazy" decoding="async"></a><figcaption><b>02 / 确认识别</b>系统给出识别到的饮品与估算区间，确认后才进入曲线。</figcaption></figure><figure><a class="ed-zoom" href="assets/caffeine-check/step-3-day.png"><img src="assets/caffeine-check/step-3-day.png" alt="Caffeine Check 当天状态：当前活跃量、当天累计与睡前预测" width="780" height="1120" loading="lazy" decoding="async"></a><figcaption><b>03 / 当天状态</b>加入后看到当前活跃量与睡前仍可能活跃的量。</figcaption></figure></div></section>
 
     <section class="mechanism" id="mechanism" data-chapter="mechanism">
-      <div class="eyebrow">Product logic</div>
+      <div class="folio"><span>03 / 估算逻辑</span></div>
       <div class="mechanism-grid">
-        <h2>先保证核心判断稳定，<br>再让输入变得自然。</h2>
-        <p>产品逻辑与表达层被刻意分开：个人基线、当天累计与状态反馈由明确规则负责；自然语言只帮助用户更快地记下一杯饮品，不应该让核心计算依赖模型是否可用。</p>
+        <h2>先保证核心判断稳定，再让输入变得自然。</h2>
+        <p>同名饮品的杯型和配方可能不同。我把识别结果做成可修改的草稿，确认后才计入当天曲线。删除记录会重新计算睡前区间。即使识别服务不可用，用户仍能手动记录。</p>
       </div>
       <div class="model-row">
-        <article><span>Profile</span><strong>Personal baseline</strong><p>用必要信息建立个人参考，而不是默认所有人相同。</p></article>
-        <article><span>Today</span><strong>Running intake log</strong><p>每次记录都会改变当天余量和后续判断。</p></article>
-        <article><span>Now</span><strong>Actionable state</strong><p>用可读状态解释数字，而不是只显示一个总量。</p></article>
+        <article><svg class="ed-symbol" viewBox="0 0 140 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="70" cy="42" r="30"/><path d="M70 12V17 M70 67V72 M40 42H45 M95 42H100 M70 24V42L85 51"/><path d="M70 42V12A30 30 0 0 1 96 57Z" fill="currentColor" opacity=".16"/></svg><span>个人资料</span><strong>个人参考值</strong><p>根据个人资料确定估算参考值。</p></article>
+        <article><svg class="ed-symbol" viewBox="0 0 140 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 31H65V47Q65 66 43 66T21 47ZM65 36C86 34 76 54 65 54M16 66H118M35 24Q30 20 36 13M47 24Q42 19 48 13"/><path fill="currentColor" opacity=".2" d="M22 41H64V47Q64 66 43 66T22 47Z"/><path d="M85 36H116L112 66H89ZM82 36H119M88 30H113L116 36H85Z"/></svg><span>今天</span><strong>当天记录</strong><p>每添加一杯，当天曲线随之更新。</p></article>
+        <article><svg class="ed-symbol" viewBox="0 0 140 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 67H132M112 14V67" stroke-dasharray="3 4"/><path d="M12 62H26V28Q46 42 65 46V16Q91 38 126 45" stroke-width="2.6"/><path fill="currentColor" opacity=".16" d="M26 67V28Q46 42 65 46V16Q91 38 112 42V67Z"/><circle cx="112" cy="42" r="4" fill="currentColor"/></svg><span>当前状态</span><strong>睡前估算</strong><p>用区间显示到睡前可能仍活跃的量。</p></article>
       </div>
     </section>
 
     <section class="decisions" id="decisions" data-chapter="decisions">
-      <div class="eyebrow">Three decisions</div>
-      <article><span>01</span><h3>One decision, not a dashboard</h3><p>首页先回答“还能不能喝”，再提供记录与细节，避免把日常工具做成需要学习的数据面板。</p></article>
-      <article><span>02</span><h3>Natural input, visible interpretation</h3><p>自然语言降低记录成本，但系统必须把识别到的饮品和估算量明确还给用户，允许发现并修正误差。</p></article>
-      <article><span>03</span><h3>Reference, not false precision</h3><p>结果使用区间、状态和解释建立信任，不把饮品估算包装成医学级精确结论。</p></article>
+      <div class="folio"><span>04 / 设计取舍</span></div>
+      <article><span>01</span><h3>先展示当天状态</h3><p>首页先回答“还能不能喝”，再提供记录与细节，避免把日常工具做成需要学习的数据面板。</p></article>
+      <article><span>02</span><h3>让识别结果可以核对</h3><p>自然语言降低记录成本，但系统必须把识别到的饮品和估算量明确还给用户，允许发现并修正误差。</p></article>
+      <article><span>03</span><h3>用区间表达估算</h3><p>结果使用区间、状态和解释建立信任，不把饮品估算包装成医学级精确结论。</p></article>
     </section>
 
-    <section class="reflection" id="reflection" data-chapter="reflection">
-      <div class="eyebrow">Reflection</div>
-      <h2>It works as a daily utility.<br>Its confidence still has boundaries.</h2>
-      <div class="reflection-columns">
-        <div><span>What the build proves</span><p>核心路径已经可以运行：建立个人资料、记录当天摄入、查看累计状态，并在浏览器中保留连续使用所需的数据。</p></div>
-        <div><span>What needs another iteration</span><p>饮品数据库覆盖、不同杯型的估算误差、提示语气与长期使用习惯仍需要更多真实使用反馈；下一轮应优先验证这些边界，而不是增加更多功能。</p></div>
-      </div>
-    </section>
+    <section class="reflection" id="reflection" data-chapter="reflection"><div class="folio"><span>05 / 产品成果</span></div><h2>每条记录都能回头修正</h2><div class="reflection-columns"><div><span>可用的浏览器工具</span><p>我把饮品识别、估算确认和当天记录放在同一页。记录保存在本地，删掉一杯，曲线也会随之更新。</p></div><div><span>估算如何表达</span><p>杯型和配方都会影响估算。我用区间展示不确定性，让用户在加入记录前核对饮品。</p></div></div></section>
 
-    <footer class="publication-end">
-      <span>Independent live lab / 2026</span>
-      <a href="index.html#caffeine">Back to all projects ↑</a>
-    <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a>
+    <footer class="publication-end"><a href="mailto:iamjunyan.lu@gmail.com">联系我 ↗</a>
+      <a href="#project">回到开头 ↑</a>
+      <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a href="index.html#about">作品首页 →</a>
     </footer>
   </main>
 

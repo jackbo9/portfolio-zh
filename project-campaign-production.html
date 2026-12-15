@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>九号 · 物料自助平台 · 陆俊彦</title>
+  <meta name="description" content="从行政活动出图到九号点单平台，我和团队用 HTML 模板复用品牌版式，让运营和电商自己制作常用物料。">
+  <link rel="canonical" href="https://jackbo9.github.io/portfolio-zh/project-campaign-production.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jackbo9.github.io/portfolio-zh/project-campaign-production.html">
+  <link rel="alternate" hreflang="en" href="https://jackbo9.github.io/portfolio-zh/project-campaign-production-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://jackbo9.github.io/portfolio-zh/project-campaign-production.html">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="project-sound-explore-studio-sidebar.css">
+  <link rel="stylesheet" href="portfolio-edition.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="九号 · 物料自助平台 · Segway-Ninebot">
+  <meta property="og:description" content="作为九号物料自助平台负责人，我设计了运营长图编辑、批量报价核对和交付后的版本复核流程。">
+  <meta property="og:image" content="https://jackbo9.github.io/portfolio-zh/assets/campaign-production/menu.webp">
+  <link rel="stylesheet" href="production-story.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="progress" aria-hidden="true"><i data-progress></i></div>
+  <aside class="studio-index">
+    <div class="index-top">
+      <a class="all-projects" href="index.html#zhihui">← 所有项目</a>
+      <a class="language-switch" href="project-campaign-production-en.html" lang="en">EN</a>
+      <button class="index-toggle" type="button" aria-expanded="false" data-index-toggle>项目目录</button>
+    </div>
+    <div class="studio-mark"><a href="index.html#about">JUNYAN LU</a><p>产品与体验设计师</p></div>
+    <div class="index-stack" data-index-stack>
+      <article class="project-card">
+        <span>01　/　Segway-Ninebot · 2026</span>
+        <h1>九号 · 物料自助平台</h1>
+        <p>我在品牌与设计中心负责点单平台，决定优先接入哪些物料，设计制作与交付流程，并用 AI 辅助完成前端实现。</p>
+        <dl>
+          <div><dt>角色</dt><dd>平台负责人、产品设计师</dd></div>
+          <div><dt>用户</dt><dd>运营、电商、设计</dd></div>
+          <div><dt>状态</dt><dd>已在内部业务中使用</dd></div>
+        </dl>
+      </article>
+      <nav class="chapter-list" aria-label="案例章节">
+        <a href="#project" data-chapter-link="project"><span>01</span>产品概览</a>
+        <a href="#workflow" data-chapter-link="workflow"><span>02</span>出图流程的变化</a>
+        <a href="#zhihui" data-chapter-link="zhihui"><span>03</span>从行政活动出图到点单</a>
+        <a href="#platform" data-chapter-link="platform"><span>04</span>平台设计与取舍</a>
+        <a href="#scenarios" data-chapter-link="scenarios"><span>05</span>三个设计场景</a>
+        <a href="#outcomes" data-chapter-link="outcomes"><span>06</span>项目成果</a>
+      </nav>
+      <a class="next-project" href="project-youfeed.html"><span>下一案例</span><strong>YouFeed →</strong></a>
+    </div>
+  </aside>
+  <main id="main" class="publication production nine-story" tabindex="-1">
+    <section id="project" data-chapter="project">
+      <div class="folio"><span>01　/　产品概览</span><span>Segway-Ninebot</span></div>
+      <h2>让运营和电商自己出图</h2>
+      <p>我负责九号内部的物料自助平台。运营和电商选模板、换内容、下载成品，设计师定规则、复核和退回修改。</p>
+      <div class="product-overview" role="group" aria-label="三个工作界面">
+        <a href="#operations">
+          <img width="1440" height="838" src="assets/campaign-production/cover.webp" alt="社区长图编辑器的封面取景、内容目录和成品预览">
+          <span>运营 · 编辑社区长图</span>
+        </a>
+        <a href="#rules">
+          <img width="1440" height="838" src="assets/campaign-production/source.webp" alt="电商报价清单与待核实的渠道贴片">
+          <span>电商 · 批量核价出图</span>
+        </a>
+        <a href="#delivery">
+          <img width="1440" height="838" src="assets/campaign-production/review.webp" alt="设计师工作台对照同笔订单的两版贴片">
+          <span>设计师 · 对照版本</span>
+        </a>
+      </div>
+    </section>
+    <section id="workflow" data-chapter="workflow">
+      <div class="folio"><span>02　/　出图流程的变化</span><span>业务背景</span></div>
+      <h2>沿用上期版式，为什么还要重新排期？</h2>
+      <p>社区栏目每期换一批话题，直播间按场次更新价格。过去，运营和电商同事手里已经有了当期内容，仍要把需求交给设计师，等出图后再核对。</p>
+      <figure class="workflow-pair" aria-label="原有流程与点单自助流程对照">
+        <div>
+          <strong>逐单制作</strong>
+          <ol>
+            <li>业务提需求</li><li>设计师排期出图</li><li>双方核对修改</li><li>设计师交付</li>
+          </ol>
+        </div>
+        <div>
+          <strong>模板自助</strong>
+          <ol>
+            <li>设计师定模板</li><li>业务更新内容</li><li>业务预览取图</li><li>设计师复核</li>
+          </ol>
+        </div>
+        <figcaption>模板接入时定义一次规则，以后的每期更新都从填写内容开始。</figcaption>
+      </figure>
+      <p>我和设计师一起把反复遇到的判断写进模板。比如一段文字多出一行，下面的话题要跟着下移。运营同事只管改文案，不必逐段挪动版面。</p>
+    </section>
+    <section id="zhihui" data-chapter="zhihui">
+      <div class="folio"><span>03　/　从行政活动出图到点单</span><span>AI 设计探索</span></div>
+      <h2>从一张活动海报，到一份设计菜单</h2>
+      <p>九号设计中心探索 AI 自助出图时，我从行政活动海报做起。假如比赛改期，能不能只改日期，保留已经选好的主视觉？</p>
+      <figure class="poster-study">
+        <div class="poster-assembly">
+          <a class="figure-zoom" href="assets/ai-zhihui/task-key-visual.jpg">
+            <img src="assets/ai-zhihui/task-key-visual.jpg" width="1024" height="1792" loading="lazy" alt="AI 生成的篮球和球场主视觉，不含活动信息">
+            <span>AI 主视觉</span>
+          </a>
+          <div class="poster-fields">
+            <strong>经办人确认内容</strong>
+            <dl>
+              <div><dt>活动</dt><dd>篮球挑战赛</dd></div>
+              <div><dt>日期</dt><dd>2026 年 9 月 18 日</dd></div>
+              <div><dt>地点</dt><dd>九号园区体育馆</dd></div>
+              <div><dt>对象</dt><dd>全体员工</dd></div>
+            </dl>
+          </div>
+          <a class="figure-zoom" href="assets/ai-zhihui/poster-output.png">
+            <img src="assets/ai-zhihui/poster-output.png" width="1080" height="1920" loading="lazy" alt="篮球挑战赛海报，品牌标识和标题排在照片上方，时间地点排在下方">
+            <span>HTML 模板导出</span>
+          </a>
+        </div>
+        <figcaption>行政活动出图 Demo · 同一次任务的主视觉与成品<span>演示活动</span></figcaption>
+      </figure>
+      <p>我提出把内容生成与排版分开，首次在活动海报中引入 HTML 模板。比赛改期时，经办人只改日期，已经选好的主视觉保持不变。</p>
+      <ol class="role-sequence"><li>AI 提供文案和主视觉候选</li><li>经办人核对日期、场地并选图</li><li>模板按品牌规范排版导出</li></ol>
+      <figure class="routes" aria-label="行政活动出图 Demo 演进为点单平台，下方对照团队同期探索的两种制作方式">
+        <ol class="product-path" aria-label="产品演进">
+          <li>
+            <small>01　我提出排版方案</small>
+            <strong>行政活动出图 Demo</strong>
+            <span>AI 生成文案和主视觉，<br>HTML 模板排成活动海报。</span>
+          </li>
+          <li>
+            <small>02　团队扩展场景</small>
+            <strong>点单原型</strong>
+            <span>把一张海报的制作流程<br>扩展为选物料、编辑和取图。</span>
+          </li>
+          <li>
+            <small>03　我接手并负责交付</small>
+            <strong>九号物料自助平台</strong>
+            <span>接入运营长图和电商贴片，<br>让不同物料共用复核流程。</span>
+          </li>
+        </ol>
+      </figure><a class="case-note-link" href="project-ai-zhihui.html">延伸阅读 · 行政活动出图 Demo →</a>
+    </section>
+    <section id="platform" data-chapter="platform">
+      <div class="folio"><span>04　/　平台设计与取舍</span><span>物料接入</span></div>
+      <h2>哪些需求值得做成模板？</h2>
+      <p>接手原型后，我用三个问题判断是否值得投入模板开发。这类物料会反复用吗？下一期允许怎么变，设计师能提前说清吗？业务同事能自己核对结果吗？</p>
+      <table class="production-choices">
+        <caption>设计中心同期探索的两条制作路径</caption>
+        <thead><tr><td></td><th scope="col">点单平台<small>HTML 模板</small></th><th scope="col">Design Bot<small>AI Agent + 智能画布</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">适用场景</th><td>版式固定，更新话题或报价</td><td>每期根据内容选图、编排</td></tr>
+          <tr><th scope="row">如何调整</th><td>改字段，直接看预览</td><td>给出要求，检查编排结果</td></tr>
+          <tr><th scope="row">维护投入</th><td>更新模板，复测排版边界</td><td>维护指令和素材，排查执行偏差</td></tr>
+        </tbody>
+      </table>
+      <p>例如，直播贴片要出多少张，取决于车型和渠道。即使一次要做几十张，组合规则也可以提前确定。我把这类任务放进点单平台，让业务同事把注意力放在核对报价上。</p>
+      <h3>设计师先定规则，业务每期自己出图</h3>
+      <p>运营改话题，电商核报价，各用一套工具。提交后，业务可以直接取图，设计师同时收到复核任务。需要改版时，双方回到原单，旧版暂停下载。</p>
+      <figure id="production-map" class="nmap">
+        <div class="nm-field">
+          <svg class="nm-defs" width="0" height="0" aria-hidden="true">
+            <defs>
+              <marker id="nm-go" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path fill="#2859d5" d="M0 0L8 4 0 8Z"/></marker>
+              <marker id="nm-help" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path fill="#007869" d="M0 0L8 4 0 8Z"/></marker>
+            </defs>
+          </svg>
+          <svg class="nm-wide" viewBox="0 0 1000 600" aria-hidden="true">
+            <g class="nm-route">
+              <path d="M152 100H250"/><path d="M152 460H250"/>
+              <path d="M470 100C580 100 504 267 580 267"/>
+              <path d="M470 460C580 460 504 293 580 293"/>
+              <path d="M664 267C750 267 694 100 826 100"/>
+              <path d="M664 293C750 293 694 460 788 460"/>
+            </g>
+            <g class="nm-support">
+              <path d="M169 280C250 280 193 146 250 146"/>
+              <path d="M169 280C250 280 193 410 250 410"/>
+              <path d="M620 377V434"/>
+              <path d="M550 480C507 480 520 312 583 302"/>
+            </g>
+          </svg>
+          <svg class="nm-narrow" viewBox="0 0 360 836" aria-hidden="true">
+            <g class="nm-support">
+              <path d="M180 106V250Q180 277 149 277H164"/>
+              <path d="M180 250Q180 277 211 277H196"/>
+              <path d="M204 452Q340 458 340 530V722Q340 755 293 755H245"/>
+              <path d="M115 755Q15 755 15 680V530Q15 458 156 452"/>
+            </g>
+            <g class="nm-route">
+              <path d="M95 222V265"/><path d="M265 222V265"/>
+              <path d="M95 380Q95 442 152 442"/><path d="M265 380Q265 442 208 442"/>
+              <path d="M180 513Q180 516 127 516Q95 516 95 541"/>
+              <path d="M180 513Q180 516 233 516Q265 516 265 560"/>
+            </g>
+          </svg>
+          <div class="nm-point nm-template">
+            <svg viewBox="0 0 104 66" aria-hidden="true">
+              <g stroke="#007869" stroke-width="1.6" stroke-linejoin="round">
+                <path fill="#bee7dc" d="M8 40L50 21 96 40 54 61Z"/>
+                <path fill="#e5f5ef" d="M8 31L50 12 96 31 54 52Z"/>
+                <path fill="white" d="M8 22L50 3 96 22 54 43Z"/>
+                <path fill="#007869" d="M21 22L49 10 55 13 28 25Z M45 32L64 23 71 26 52 35Z"/>
+                <path stroke-dasharray="3 2" fill="none" d="M35 27L61 15 69 19 43 31Z"/>
+              </g>
+            </svg>
+            <strong>设计师预设模板</strong><small>锁定版式 · 开放字段</small>
+          </div>
+          <div class="nm-point nm-copy">
+            <div class="nm-paper" aria-hidden="true"><b># 寻味地图</b><i></i><i></i><i></i></div>
+            <strong>运营 · 话题稿</strong>
+          </div>
+          <div class="nm-point nm-sheet">
+            <div class="nm-paper" aria-hidden="true"><b>M95c</b><em>¥ 5099</em></div>
+            <strong>电商 · 报价单</strong>
+          </div>
+          <a class="nm-point nm-edit" href="#operations"><img src="assets/campaign-production/focus.webp" alt="寻味地图编辑器"><strong>编辑话题，预览长图 ↘</strong></a>
+          <a class="nm-point nm-price" href="#rules"><img src="assets/campaign-production/selection.webp" alt="M95c 批量清单"><strong>核对价格与渠道 ↘</strong></a>
+          <div class="nm-point nm-order">
+            <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#2859d5"/><g fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M19 25H32L37 30H53V49H19Z M30 39L35 43 43 36"/></g></svg>
+            <strong>提交订单</strong><small>可直接取图</small>
+          </div>
+          <div class="nm-point nm-long"><img src="assets/campaign-production/longform.webp" alt="九号作灵感完整长图"><strong>社区长图</strong></div>
+          <div class="nm-point nm-stack"><div><img src="assets/campaign-production/selection.webp" alt="M95c 直播贴片"></div><strong>京东与天猫贴片</strong></div>
+          <a class="nm-point nm-review" href="#delivery"><img src="assets/campaign-production/review.webp" alt="改价前后两版贴片"><strong>设计师并行复核 ↘</strong></a>
+          <div class="nm-point nm-back">需修改时退回原单</div>
+        </div>
+        <figcaption><span>业务出图</span><span>设计师介入</span><span>点击界面查看交互细节 ↘</span></figcaption>
+      </figure>
+      <details class="menu-detail"><summary>查看物料菜单与交付规格</summary>
+      <figure class="menu-proof">
+        <a class="figure-zoom" href="assets/campaign-production/menu.webp"><img width="1356" height="577" src="assets/campaign-production/menu.webp" loading="lazy" alt="设计菜单分别列出社区长图和直播贴片的输入材料与交付规格"></a>
+        <figcaption>同一份设计菜单，按物料进入对应工具<span>提交后共用取图与复核流程</span></figcaption>
+      </figure>
+      </details>
+    </section>
+    <section id="scenarios" data-chapter="scenarios">
+      <div class="folio"><span>05　/　三个设计场景</span><span>交互细节</span></div>
+      <div class="scenario-switch" role="group" aria-label="切换设计场景" hidden>
+        <button aria-controls="operations">运营编辑</button>
+        <button aria-controls="rules">报价核对</button>
+        <button aria-controls="delivery">改价复核</button>
+      </div>
+        <article id="operations" class="scenario">
+          <h3>长图里发现错字，怎么找到对应段落？</h3>
+          <p>长图里的话题排版相似。校对时发现错字，再回表单找，很容易改错段。我让画面、目录和输入框指向同一个话题，调整顺序后也跟着走。</p>
+          <details class="workflow-film">
+            <summary>从话题修改到长图下载 · 0:18</summary>
+            <video controls playsinline muted preload="none" width="1440" height="900" aria-label="从话题修改到长图下载" poster="assets/campaign-production/focus.webp" src="assets/campaign-production/ops.mp4">
+              <track default kind="captions" srclang="zh" label="中文" src="assets/campaign-production/ops-zh.vtt">
+            </video>
+            <small>本地产品演示 · 示例订单</small>
+          </details>
+          <figure>
+            <div class="spread"><a class="figure-zoom" href="assets/campaign-production/focus.webp"><img width="1440" height="838" src="assets/campaign-production/focus.webp" alt="选中寻味地图，目录、长图正文和编辑字段同步高亮"></a><a class="figure-zoom" href="assets/campaign-production/longform.webp"><img width="1080" height="4876" src="assets/campaign-production/longform.webp" alt="同一期导出的完整长图"></a></div>
+            <figcaption>编辑「寻味地图」时，可以滚动查看上下文，再回到原来的输入位置。<span>1080 × 4876 px</span></figcaption></figure>
+        </article>
+        <article id="rules" class="scenario">
+          <h3>同一行有两个报价，哪些贴片能先做？</h3>
+          <p>一份历史需求写的是 E2 Pro，素材链接却指向 F2。我把原文放在预览旁，方便电商同事对照核实。系统按行拆出车型、价格和渠道，遇到有歧义的报价就暂停这一项，其余物料可以先做。</p>
+          <figure class="quote-example">
+            <div class="quote-switch" role="group" aria-label="报价核对过程" hidden>
+              <button type="button" aria-pressed="true" aria-controls="conflict">发现冲突</button>
+              <button type="button" aria-pressed="false" aria-controls="resolved">确认报价</button>
+            </div>
+            <div aria-live="polite">
+              <div id="conflict"><a class="figure-zoom" href="assets/campaign-production/source.webp"><img width="1440" height="838" src="assets/campaign-production/source.webp" alt="M95c 原文包含 5299 与 5099，系统保留两个候选价格"></a><p>示例报价单第 02 行出现 5299 和 5099。系统留空到手价，保留两个候选值。</p></div>
+              <div id="resolved"><a class="figure-zoom" href="assets/campaign-production/selection.webp"><img width="1440" height="838" src="assets/campaign-production/selection.webp" alt="确认 5099 后，京东和天猫两张贴片可以制作"></a><p>业务同事选定 5099 元，可以只制作 M95c 的京东和天猫两张贴片。</p></div>
+            </div></figure>
+        </article>
+        <article id="delivery" class="scenario">
+          <h3>改价后，设计师如何核对哪一版能用？</h3>
+          <p>同一笔 M95c 订单，第一次选定的是 5099 元，退回后改成 5299 元。我把原始报价、上次意见和两版贴片放在一起，设计师可以按渠道检查新价格有没有改全。</p>
+          <details class="workflow-film">
+            <summary>双渠道改价与版本复核 · 0:23</summary>
+            <video controls playsinline muted preload="none" width="1440" height="900" aria-label="双渠道改价与版本复核" poster="assets/campaign-production/review.webp" src="assets/campaign-production/production.mp4">
+              <track default kind="captions" srclang="zh" label="中文" src="assets/campaign-production/production-zh.vtt">
+            </video>
+            <small>本地产品演示 · 示例订单</small>
+          </details>
+          <figure>
+            <a class="figure-zoom" href="assets/campaign-production/review.webp"><img width="1440" height="838" src="assets/campaign-production/review.webp" alt="设计师对照核对同一笔订单改价前后的两张贴片和原文"></a>
+            <figcaption>同一笔示例订单 · M95c 改价，保留原文和上次复核意见。<span>¥ 5099 → ¥ 5299</span></figcaption></figure>
+        </article>
+    </section>
+    <section id="outcomes" data-chapter="outcomes">
+      <div class="folio"><span>06　/　项目成果</span><span>已在九号内部使用</span></div>
+      <h2>沿用模板，下一期无需重新排期</h2>
+      <p>我接手点单原型后，作为平台负责人主导了产品设计和上线。业务同事和设计师已通过平台完成物料交付。</p>
+      <dl class="field-log">
+        <div><dt>社区运营</dt><dd>运营可以沿用上期版式，替换话题和配图，预览整张长图后直接下载。</dd></div>
+        <div><dt>电商团队</dt><dd>电商同事可以用一份报价单批量生成多渠道直播贴片。个别车型价格待确认，其他车型照常出图。</dd></div>
+        <div><dt>设计团队</dt><dd>设计师一次定义版式，后续各期复用。改价后可在原单对照新旧版本，平台只提供新版下载。</dd></div>
+      </dl>
+    </section>
+    <footer class="publication-end"><a href="mailto:iamjunyan.lu@gmail.com">联系我 ↗</a>
+      <a href="#project">回到开头 ↑</a>
+      <a href="output/pdf/Junyan_Lu_CV_CN.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a href="project-youfeed.html">YouFeed →</a>
+    </footer>
+  </main>
+  <script src="project-sound-explore-studio-sidebar.js"></script>
+  <script src="production-story.js"></script>
+</body>
+</html>
