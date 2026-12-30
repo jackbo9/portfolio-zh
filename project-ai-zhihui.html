@@ -33,7 +33,7 @@
 <section class="zh-section zh-build" id="build" data-zh-chapter="build"><div class="folio"><span>05 / 实现过程</span></div><h2>把设计判断做成能运行的系统。</h2><p>我先把每个环节的输入输出、状态流转和判断标准定义清楚，说明什么由用户确认，什么交给模型，什么必须由模板保证。定义清楚之后，我借 AI 辅助把它做出来，再逐层验证它是否真的按预期运行。</p><ol class="zh-flow"><li><small>输入、编辑、选择与恢复</small><b>用户工作台</b></li><li><small>文案、主视觉与确认状态</small><b>生成与确认</b></li><li><small>确认后的排版与导出</small><b>模板与输出</b></li></ol><h3>实现之后才浮现的三个问题</h3><ol class="zh-flow"><li><small>文案长度进入真实模板之后</small><b>标题容量</b></li><li><small>改动文案与已有主视觉之间</small><b>版本对应关系</b></li><li><small>草稿预览与正式导出之间</small><b>一致性检查</b></li></ol><p>这些问题在静态原型里都看不出来，只有真的生成过一遍才暴露，也因此成为下一轮模板与规则调整的输入。</p><h3>画幅本身也带来一类限制。</h3><p>竖版的留白与主体位置，裁到横版或 Banner 时未必成立。现阶段采用同一素材的基础裁切，后续考虑以已确认图片为参考生成同场景变体；这仍是待实施方向。</p><p>当前的 Demo 适合小范围试用；生产环境的可靠性、多人同时使用与组织级推广仍需后续建设。</p><div class="zh-roles"><div class="zh-outcome"><strong>已经形成的交付</strong><p>员工活动场景的可运行 Demo，文案与主视觉分步确认、模板排版和 PNG 输出。首屏海报与任务链中的主视觉、成品来自同一条已完成任务；流程截图使用示例数据，两者明确区分。</p></div><div><strong>下一步要用真实任务回答</strong><p>行政同事能否独立完成？在哪一步需要帮助？得到可用稿件需要多少修改？物料最终是否被实际使用？这些观察将决定下一轮优先级。目前已获得初步单张制作计时；实际采用、稳定性与沟通改善仍待验证。</p></div></div></section>
 <footer class="publication-end"><a href="mailto:iamjunyan.lu@gmail.com">联系我 ↗</a>
       <a href="#project">回到开头 ↑</a>
-      <a href="output/pdf/Junyan_Lu_CV_CN.pdf?v=ff5993fff2" target="_blank" rel="noopener">CV ↗</a>
+      <a href="output/pdf/Junyan_Lu_CV_CN.pdf?v=d79382c9a8" target="_blank" rel="noopener">CV ↗</a>
       <a href="project-campaign-production.html#zhihui">九号 · 物料自助平台 →</a>
     </footer>
 </main><script src="project-sound-explore-studio-sidebar.js?v=phase1"></script></body></html>
