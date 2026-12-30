@@ -27,6 +27,11 @@ favicon.png
 about.html
 about-en.html
 assets/junyan-profile.webp
+assets/home/ninebot-zh.webp
+assets/home/ninebot-en.webp
+assets/home/sound.webp
+assets/home/caffeine.webp
+assets/home/research.webp
 # Release verification
 scripts/check-release.mjs
 .github/workflows/static-release-check.yml
