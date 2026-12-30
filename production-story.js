@@ -23,7 +23,9 @@
       return Boolean(step)
     }
   }
-  setup(document.querySelector('.quote-switch'))
+  setup(document.querySelector('.quote-example .quote-switch'))
+  const orderSteps = document.querySelector('.order-steps')
+  if (orderSteps) setup(orderSteps)
   const controls = document.querySelector('.scenario-switch')
   const reveal = controls && setup(controls)
   const anchors = {overview:'project', 'template-rules':'rules', 'staff-trial':'zhihui', agent:'rules'}

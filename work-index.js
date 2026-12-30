@@ -27,8 +27,8 @@ function mark(id) {
 }
 function syncHash() {
   const id = location.hash.slice(1);
-  mark(id || "about");
-  language.hash = id;
+  mark(id || (document.body.classList.contains("profile") ? "profile" : "home"));
+  language.hash = document.body.classList.contains("profile") ? "" : id;
 }
 window.addEventListener("hashchange", syncHash);
 syncHash();
@@ -46,6 +46,6 @@ function setPractice(step) {
   balance.setAttribute("aria-valuetext", notes[step].querySelector("small").textContent);
   poles.forEach(pole => pole.setAttribute("aria-pressed", String(Number(pole.dataset.step) === step)));
 }
-balance.addEventListener("input", () => setPractice(balance.valueAsNumber));
+balance?.addEventListener("input", () => setPractice(balance.valueAsNumber));
 poles.forEach(pole => pole.addEventListener("click", () => setPractice(Number(pole.dataset.step))));
-setPractice(balance.valueAsNumber);
+if (balance) setPractice(balance.valueAsNumber);

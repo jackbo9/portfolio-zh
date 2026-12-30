@@ -24,7 +24,9 @@ robots.txt
 sitemap.xml
 .nojekyll
 favicon.png
-
+about.html
+about-en.html
+assets/junyan-profile.webp
 # Release verification
 scripts/check-release.mjs
 .github/workflows/static-release-check.yml
@@ -41,6 +43,14 @@ project-campaign-production-en.html
 production-story.css
 production-story.js
 assets/campaign-production/cover.webp
+assets/campaign-production/en/cover.webp
+assets/campaign-production/en/menu.webp
+assets/campaign-production/en/focus.webp
+assets/campaign-production/en/source.webp
+assets/campaign-production/en/selection.webp
+assets/campaign-production/en/review.webp
+assets/campaign-production/en/ops.mp4
+assets/campaign-production/en/production.mp4
 assets/campaign-production/menu.webp
 assets/campaign-production/focus.webp
 assets/campaign-production/longform.webp

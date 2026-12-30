@@ -32,7 +32,7 @@
       <article class="project-card">
         <span>01　/　Segway-Ninebot · 2026</span>
         <h1>九号 · 物料自助平台</h1>
-        <p>我在品牌与设计中心负责点单平台，决定优先接入哪些物料，设计制作与交付流程，并用 AI 辅助完成前端实现。</p>
+        <p>我接手团队的点单原型，决定先支持哪些物料，设计制作与交付流程，借助 AI 完成前端开发，推动平台在九号内部上线。</p>
         <dl>
           <div><dt>角色</dt><dd>平台负责人、产品设计师</dd></div>
           <div><dt>用户</dt><dd>运营、电商、设计</dd></div>
@@ -53,8 +53,8 @@
   <main id="main" class="publication production nine-story" tabindex="-1">
     <section id="project" data-chapter="project">
       <div class="folio"><span>01　/　产品概览</span><span>Segway-Ninebot</span></div>
-      <h2>让运营和电商自己出图</h2>
-      <p>我负责九号内部的物料自助平台。运营和电商选模板、换内容、下载成品，设计师定规则、复核和退回修改。</p>
+      <h2>当业务能自己出图，设计师负责什么？</h2>
+      <p>我负责九号的物料自助平台。运营用它编辑社区长图，电商用一份报价单生成多渠道直播贴片。设计师提前定好版式，出图后并行复核，业务无需等审批就能取图。</p>
       <div class="product-overview" role="group" aria-label="三个工作界面">
         <a href="#operations">
           <img width="1440" height="838" src="assets/campaign-production/cover.webp" alt="社区长图编辑器的封面取景、内容目录和成品预览">
@@ -73,7 +73,7 @@
     <section id="workflow" data-chapter="workflow">
       <div class="folio"><span>02　/　出图流程的变化</span><span>业务背景</span></div>
       <h2>沿用上期版式，为什么还要重新排期？</h2>
-      <p>社区栏目每期换一批话题，直播间按场次更新价格。过去，运营和电商同事手里已经有了当期内容，仍要把需求交给设计师，等出图后再核对。</p>
+      <p>九号设计中心在探索用 AI 加快出图。可直播间临时改价时，电商同事手里已经有了新价格和上场的版式。他们还得把报价交给设计师，等对方排期、改图，再逐张核对。</p>
       <figure class="workflow-pair" aria-label="原有流程与点单自助流程对照">
         <div>
           <strong>逐单制作</strong>
@@ -84,17 +84,16 @@
         <div>
           <strong>模板自助</strong>
           <ol>
-            <li>设计师定模板</li><li>业务更新内容</li><li>业务预览取图</li><li>设计师复核</li>
+            <li>设计师定模板</li><li>业务更新内容</li><li>业务核对预览</li><li>取图与复核并行</li>
           </ol>
         </div>
-        <figcaption>模板接入时定义一次规则，以后的每期更新都从填写内容开始。</figcaption>
+        <figcaption>设计师把每次都要做的排版判断写进模板，业务从第二次使用起就能沿用。</figcaption>
       </figure>
-      <p>我和设计师一起把反复遇到的判断写进模板。比如一段文字多出一行，下面的话题要跟着下移。运营同事只管改文案，不必逐段挪动版面。</p>
     </section>
     <section id="zhihui" data-chapter="zhihui">
       <div class="folio"><span>03　/　从行政活动出图到点单</span><span>AI 设计探索</span></div>
       <h2>从一张活动海报，到一份设计菜单</h2>
-      <p>九号设计中心探索 AI 自助出图时，我从行政活动海报做起。假如比赛改期，能不能只改日期，保留已经选好的主视觉？</p>
+      <p>这条路径最早在行政活动海报里试过。我和行政、品牌设计同事一起做出图演示，提出用 HTML 模板排版。这样一来，活动改期只需改日期，已经选好的主视觉可以保留。</p>
       <figure class="poster-study">
         <div class="poster-assembly">
           <a class="figure-zoom" href="assets/ai-zhihui/task-key-visual.jpg">
@@ -117,14 +116,12 @@
         </div>
         <figcaption>行政活动出图 Demo · 同一次任务的主视觉与成品<span>演示活动</span></figcaption>
       </figure>
-      <p>我提出把内容生成与排版分开，首次在活动海报中引入 HTML 模板。比赛改期时，经办人只改日期，已经选好的主视觉保持不变。</p>
-      <ol class="role-sequence"><li>AI 提供文案和主视觉候选</li><li>经办人核对日期、场地并选图</li><li>模板按品牌规范排版导出</li></ol>
       <figure class="routes" aria-label="行政活动出图 Demo 演进为点单平台，下方对照团队同期探索的两种制作方式">
         <ol class="product-path" aria-label="产品演进">
           <li>
             <small>01　我提出排版方案</small>
             <strong>行政活动出图 Demo</strong>
-            <span>AI 生成文案和主视觉，<br>HTML 模板排成活动海报。</span>
+            <span>AI 提供文案和配图，<br>经办人确认后由模板排版。</span>
           </li>
           <li>
             <small>02　团队扩展场景</small>
@@ -142,7 +139,8 @@
     <section id="platform" data-chapter="platform">
       <div class="folio"><span>04　/　平台设计与取舍</span><span>物料接入</span></div>
       <h2>哪些需求值得做成模板？</h2>
-      <p>接手原型后，我用三个问题判断是否值得投入模板开发。这类物料会反复用吗？下一期允许怎么变，设计师能提前说清吗？业务同事能自己核对结果吗？</p>
+      <p>我优先接入社区长图和直播贴片。两者反复制作，版式规则能提前定下来，运营和电商也能自己核对内容。比如直播贴片数量虽多，按车型和渠道就能确定要出哪几张。</p>
+      <details class="menu-detail"><summary>为什么用 HTML 模板？对照同期的 Design Bot 方案</summary>
       <table class="production-choices">
         <caption>设计中心同期探索的两条制作路径</caption>
         <thead><tr><td></td><th scope="col">点单平台<small>HTML 模板</small></th><th scope="col">Design Bot<small>AI Agent + 智能画布</small></th></tr></thead>
@@ -152,9 +150,8 @@
           <tr><th scope="row">维护投入</th><td>更新模板，复测排版边界</td><td>维护指令和素材，排查执行偏差</td></tr>
         </tbody>
       </table>
-      <p>例如，直播贴片要出多少张，取决于车型和渠道。即使一次要做几十张，组合规则也可以提前确定。我把这类任务放进点单平台，让业务同事把注意力放在核对报价上。</p>
-      <h3>设计师先定规则，业务每期自己出图</h3>
-      <p>运营改话题，电商核报价，各用一套工具。提交后，业务可以直接取图，设计师同时收到复核任务。需要改版时，双方回到原单，旧版暂停下载。</p>
+      </details>
+      <h3>两种编辑方式，共用一套交付流程</h3>
       <figure id="production-map" class="nmap">
         <div class="nm-field">
           <svg class="nm-defs" width="0" height="0" aria-hidden="true">
@@ -218,7 +215,7 @@
             <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#2859d5"/><g fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M19 25H32L37 30H53V49H19Z M30 39L35 43 43 36"/></g></svg>
             <strong>提交订单</strong><small>可直接取图</small>
           </div>
-          <div class="nm-point nm-long"><img src="assets/campaign-production/longform.webp" alt="九号作灵感完整长图"><strong>社区长图</strong></div>
+          <div class="nm-point nm-long"><img src="assets/campaign-production/longform.webp" alt="九号创作灵感完整长图"><strong>社区长图</strong></div>
           <div class="nm-point nm-stack"><div><img src="assets/campaign-production/selection.webp" alt="M95c 直播贴片"></div><strong>京东与天猫贴片</strong></div>
           <a class="nm-point nm-review" href="#delivery"><img src="assets/campaign-production/review.webp" alt="改价前后两版贴片"><strong>设计师并行复核 ↘</strong></a>
           <div class="nm-point nm-back">需修改时退回原单</div>
@@ -231,6 +228,30 @@
         <figcaption>同一份设计菜单，按物料进入对应工具<span>提交后共用取图与复核流程</span></figcaption>
       </figure>
       </details>
+      <h3>为什么允许业务先取图？</h3>
+      <p>如果每张图都要等设计师批准，排期就换到了下载前。我把取图和复核放在同一步。设计师发现问题时，可以退回原单，暂停旧版下载。</p>
+      <figure class="order-demo" aria-label="M95c 示例订单的版本变化">
+        <div class="quote-switch order-steps" role="group" aria-label="查看不同交付阶段" hidden>
+          <button aria-controls="order-first">首次提交</button>
+          <button aria-controls="order-return">退回改价</button>
+          <button aria-controls="order-new">重新提交</button>
+        </div>
+        <div aria-live="polite">
+          <div id="order-first" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V1　/　¥5,099</small><strong>业务可下载，设计师待复核</strong>电商确认报价后即可取走京东和天猫两张贴片。设计师同时收到复核任务。</div>
+          </div>
+          <div id="order-return" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V1　/　¥5,099</small><strong>暂停旧版下载</strong>设计师要求两个渠道都改为 ¥5,299。电商在原单中看到修改意见，保留车型和渠道，只改价格。</div>
+          </div>
+          <div id="order-new" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V2　/　¥5,299</small><strong>只开放新版下载</strong>电商重新提交两张贴片。设计师仍能查看旧版，逐个渠道对照修改结果。</div>
+          </div>
+        </div>
+        <figcaption>示例订单 · M95c　京东 / 天猫<a href="#delivery">查看复核界面 ↘</a></figcaption>
+      </figure>
     </section>
     <section id="scenarios" data-chapter="scenarios">
       <div class="folio"><span>05　/　三个设计场景</span><span>交互细节</span></div>
@@ -268,7 +289,7 @@
         </article>
         <article id="delivery" class="scenario">
           <h3>改价后，设计师如何核对哪一版能用？</h3>
-          <p>同一笔 M95c 订单，第一次选定的是 5099 元，退回后改成 5299 元。我把原始报价、上次意见和两版贴片放在一起，设计师可以按渠道检查新价格有没有改全。</p>
+          <p>我把原始报价、上次意见和两版贴片放在同一个工作台。设计师切换京东和天猫，就能逐一确认两个渠道是否都改到了 5299 元。</p>
           <details class="workflow-film">
             <summary>双渠道改价与版本复核 · 0:23</summary>
             <video controls playsinline muted preload="none" width="1440" height="900" aria-label="双渠道改价与版本复核" poster="assets/campaign-production/review.webp" src="assets/campaign-production/production.mp4">
@@ -284,7 +305,7 @@
     <section id="outcomes" data-chapter="outcomes">
       <div class="folio"><span>06　/　项目成果</span><span>已在九号内部使用</span></div>
       <h2>沿用模板，下一期无需重新排期</h2>
-      <p>我接手点单原型后，作为平台负责人主导了产品设计和上线。业务同事和设计师已通过平台完成物料交付。</p>
+      <p>平台已在九号内部上线，业务同事和设计师通过它完成了实际交付。对已接入的物料，设计师可以把精力放在维护模板和处理例外上。</p>
       <dl class="field-log">
         <div><dt>社区运营</dt><dd>运营可以沿用上期版式，替换话题和配图，预览整张长图后直接下载。</dd></div>
         <div><dt>电商团队</dt><dd>电商同事可以用一份报价单批量生成多渠道直播贴片。个别车型价格待确认，其他车型照常出图。</dd></div>

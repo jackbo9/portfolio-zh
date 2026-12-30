@@ -16,7 +16,7 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="Ninebot creative tools · Segway-Ninebot">
   <meta property="og:description" content="I led design and launch of a self-service platform for newsletters and livestream graphics at Segway-Ninebot.">
-  <meta property="og:image" content="https://jackbo9.github.io/portfolio-zh/assets/campaign-production/cover.webp">
+  <meta property="og:image" content="https://jackbo9.github.io/portfolio-zh/assets/campaign-production/en/cover.webp">
   <link rel="stylesheet" href="production-story.css">
 </head>
 <body>
@@ -33,7 +33,7 @@
       <article class="project-card">
         <span>01　/　Segway-Ninebot · 2026</span>
         <h1>Ninebot creative tools</h1>
-        <p>I prioritized asset types, designed the workflows and built the front end with AI assistance.</p>
+        <p>I took the team’s prototype through internal launch. I chose which requests to support, designed the workflows and built the front end with AI assistance.</p>
         <dl>
           <div><dt>Role</dt><dd>Platform owner, product designer</dd></div>
           <div><dt>Teams</dt><dd>Community, e-commerce, design</dd></div>
@@ -54,22 +54,23 @@
   <main id="main" class="publication production nine-story" tabindex="-1">
     <section id="project" data-chapter="project">
       <div class="folio"><span>01 / Overview</span><span>Segway-Ninebot</span></div>
-      <h2>Self-service graphics for community and e‑commerce teams</h2>
-      <p>I designed a platform where community editors update newsletters and e-commerce teams turn price lists into batches of livestream graphics. Designers set the layout rules, so teams can download files without waiting for approval.</p>
+      <h2>When teams make their own graphics, what do designers own?</h2>
+      <p>Community editors create newsletters and e-commerce teams turn price lists into livestream graphics. Designers set layout rules in advance and review each order without delaying downloads.</p>
       <div class="product-overview" role="group" aria-label="Explore three workflows">
         <a href="#operations">
-          <img width="1440" height="838" src="assets/campaign-production/cover.webp" alt="Newsletter editor with a cover crop tool, section list and full preview">
+          <img width="1440" height="838" src="assets/campaign-production/en/cover.webp" alt="Newsletter editor with a cover crop tool, section list and full preview">
           <span>Edit a newsletter</span>
         </a>
         <a href="#rules">
-          <img width="1440" height="838" src="assets/campaign-production/source.webp" alt="Price list beside channel-specific graphics awaiting verification">
+          <img width="1440" height="838" src="assets/campaign-production/en/source.webp" alt="Price list beside channel-specific graphics awaiting verification">
           <span>Check prices</span>
         </a>
         <a href="#delivery">
-          <img width="1440" height="838" src="assets/campaign-production/review.webp" alt="Two versions of a price graphic for the same request in the designer’s workspace">
+          <img width="1440" height="838" src="assets/campaign-production/en/review.webp" alt="Two versions of a price graphic for the same request in the designer’s workspace">
           <span>Compare versions</span>
         </a>
       </div>
+      <small class="translation-note">I translated the interface for this case study and kept the original Chinese newsletter content.</small>
     </section>
     <section id="workflow" data-chapter="workflow">
       <div class="folio"><span>02 / The workflow</span><span>The bottleneck</span></div>
@@ -85,17 +86,16 @@
         <div>
           <strong>Self-service</strong>
           <ol>
-            <li>Pick a template</li><li>Update content</li><li>Download files</li><li>Design review</li>
+            <li>Pick a template</li><li>Update content</li><li>Check preview</li><li>Download &amp; review</li>
           </ol>
         </div>
         <figcaption>Designers set the rules once. Each new issue starts with the content.</figcaption>
       </figure>
-      <p>I worked with designers to build recurring layout decisions into the templates. When a headline wraps onto a second line, for example, the stories below shift down automatically.</p>
     </section>
     <section id="zhihui" data-chapter="zhihui">
       <div class="folio"><span>03 / Origins</span><span>AI exploration</span></div>
       <h2>From an event poster to a self-service platform</h2>
-      <p>As our design team explored AI tools for colleagues outside design, I started with an internal basketball tournament. If the game moved to a new date, could the organizer update the poster without regenerating the artwork?</p>
+      <p>While exploring AI tools at Ninebot, I worked with event organizers and brand designers on a poster demo. I proposed using HTML templates so organizers could change a date without losing the artwork they had chosen.</p>
       <figure class="poster-study">
         <div class="poster-assembly">
           <a class="figure-zoom" href="assets/ai-zhihui/task-key-visual.jpg">
@@ -118,8 +118,6 @@
         </div>
         <figcaption>The same artwork before and after the HTML template applies the layout.<span>Event poster demo</span></figcaption>
       </figure>
-      <p>I proposed separating content generation from layout with an HTML template. If the game moved to a new date, the organizer could update one field and keep the approved artwork.</p>
-      <ol class="role-sequence"><li>AI suggests copy and artwork</li><li>The organizer confirms event details</li><li>The template applies brand rules</li></ol>
       <figure class="routes" aria-label="How the event poster demo evolved into an internal platform">
         <ol class="product-path" aria-label="Product history">
           <li>
@@ -143,7 +141,8 @@
     <section id="platform" data-chapter="platform">
       <div class="folio"><span>04 / Product decisions</span><span>Scope</span></div>
       <h2>Which requests justify building a template?</h2>
-      <p>When I took over the prototype, I used three questions to prioritize requests. How often does the work recur? Can designers define what can change? Can the team requesting the asset verify the result?</p>
+      <p>I prioritized newsletters and livestream graphics. Both recur often, designers can specify what changes, and the people providing the content can check the output. Even a batch of dozens of price graphics follows a simple rule. Each model needs one graphic per sales channel.</p>
+      <details class="menu-detail"><summary>Why templates? Compare the Design Bot approach</summary>
       <table class="production-choices">
         <caption>Two approaches our design team explored in parallel</caption>
         <thead><tr><td></td><th scope="col">Self-service platform<small>HTML templates</small></th><th scope="col">Design Bot<small>AI agent + interactive canvas</small></th></tr></thead>
@@ -153,9 +152,8 @@
           <tr><th scope="row">Upkeep</th><td>Test layout limits as templates evolve</td><td>Refine prompts, maintain assets and investigate unexpected results</td></tr>
         </tbody>
       </table>
-      <p>Livestream graphics were a good fit. A single price list might call for dozens of graphics, but each corresponds to a product model and a sales channel. The platform can generate those combinations while the team focuses on checking prices.</p>
+      </details>
       <h3>Two editors share one review process</h3>
-      <p>I designed a visual editor for newsletters and a price table for e-commerce. Both teams can download immediately. Designers review each order and can block outdated files while preserving earlier comments.</p>
       <figure id="production-map" class="nmap">
         <div class="nm-field">
           <svg class="nm-defs" width="0" height="0" aria-hidden="true">
@@ -213,25 +211,49 @@
             <div class="nm-paper" aria-hidden="true"><b>M95c</b><em>¥ 5099</em></div>
             <strong>Price list</strong>
           </div>
-          <a class="nm-point nm-edit" href="#operations"><img src="assets/campaign-production/focus.webp" alt="Newsletter editor"><strong>Edit and preview ↘</strong></a>
-          <a class="nm-point nm-price" href="#rules"><img src="assets/campaign-production/selection.webp" alt="M95c product list"><strong>Check prices ↘</strong></a>
+          <a class="nm-point nm-edit" href="#operations"><img src="assets/campaign-production/en/focus.webp" alt="Newsletter editor"><strong>Edit and preview ↘</strong></a>
+          <a class="nm-point nm-price" href="#rules"><img src="assets/campaign-production/en/selection.webp" alt="M95c product list"><strong>Check prices ↘</strong></a>
           <div class="nm-point nm-order">
             <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#2859d5"/><g fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M19 25H32L37 30H53V49H19Z M30 39L35 43 43 36"/></g></svg>
             <strong>Submit order</strong><small>Files ready</small>
           </div>
           <div class="nm-point nm-long"><img src="assets/campaign-production/longform.webp" alt="Full newsletter"><strong>Newsletter</strong></div>
-          <div class="nm-point nm-stack"><div><img src="assets/campaign-production/selection.webp" alt="M95c graphic"></div><strong>JD and Tmall</strong></div>
-          <a class="nm-point nm-review" href="#delivery"><img src="assets/campaign-production/review.webp" alt="Two versions of the graphic"><strong>Designer review ↘</strong></a>
+          <div class="nm-point nm-stack"><div><img src="assets/campaign-production/en/selection.webp" alt="M95c graphic"></div><strong>JD and Tmall</strong></div>
+          <a class="nm-point nm-review" href="#delivery"><img src="assets/campaign-production/en/review.webp" alt="Two versions of the graphic"><strong>Designer review ↘</strong></a>
           <div class="nm-point nm-back">Return for edits</div>
         </div>
         <figcaption><span>Production</span><span>Design</span><span>Explore each screen ↘</span></figcaption>
       </figure>
       <details class="menu-detail"><summary>View the asset catalog and file specifications</summary>
       <figure class="menu-proof">
-        <a class="figure-zoom" href="assets/campaign-production/menu.webp"><img width="1356" height="577" src="assets/campaign-production/menu.webp" loading="lazy" alt="Catalog showing required inputs and output specifications for newsletters and livestream graphics"></a>
+        <a class="figure-zoom" href="assets/campaign-production/en/menu.webp"><img width="1356" height="577" src="assets/campaign-production/en/menu.webp" loading="lazy" alt="Catalog showing required inputs and output specifications for newsletters and livestream graphics"></a>
         <figcaption>Each format opens its own tool.<span>Both share a review and download history.</span></figcaption>
       </figure>
       </details>
+      <h3>Why let teams download before approval?</h3>
+      <p>Requiring sign-off on every file would move the queue to the end of the process. I let teams download as soon as they submit. Designers can flag corrections and pause further downloads of the old version.</p>
+      <figure class="order-demo" aria-label="M95c sample order history">
+        <div class="quote-switch order-steps" role="group" aria-label="Order stage" hidden>
+          <button aria-controls="order-first">Submitted</button>
+          <button aria-controls="order-return">Changes requested</button>
+          <button aria-controls="order-new">Revised</button>
+        </div>
+        <div aria-live="polite">
+          <div id="order-first" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V1 / ¥5,099</small><strong>Ready to download</strong>The e-commerce team can download both graphics for JD.com and Tmall while the designer reviews them.</div>
+          </div>
+          <div id="order-return" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V1 / ¥5,099</small><strong>Downloads paused</strong>The designer requests ¥5,299 on both channels. The team edits the price on the original order without reselecting the model or channels.</div>
+          </div>
+          <div id="order-new" class="order-state">
+            <div class="order-art" aria-hidden="true"></div>
+            <div><small>V2 / ¥5,299</small><strong>Only the new files are available</strong>The designer can still compare both versions to verify the correction on each channel.</div>
+          </div>
+        </div>
+        <figcaption>Sample order · M95c<a href="#delivery">See the review screen ↘</a></figcaption>
+      </figure>
     </section>
     <section id="scenarios" data-chapter="scenarios">
       <div class="folio"><span>05 / Interaction design</span><span>Three workflows</span></div>
@@ -245,13 +267,13 @@
           <p>Similar-looking stories made it easy to edit the wrong section. I linked each story in the preview to its outline entry and editing fields. The three stay in sync even when the editor reorders the stories.</p>
           <details class="workflow-film">
             <summary>Edit a story and download the newsletter · 0:18</summary>
-            <video controls playsinline muted preload="none" width="1440" height="900" aria-label="Edit a story and download the newsletter" poster="assets/campaign-production/focus.webp" src="assets/campaign-production/ops.mp4">
+            <video controls playsinline muted preload="none" width="1440" height="838" aria-label="Edit a story and download the newsletter" poster="assets/campaign-production/en/focus.webp" src="assets/campaign-production/en/ops.mp4">
               <track default kind="captions" srclang="en" label="English" src="assets/campaign-production/ops-en.vtt">
             </video>
             <small>Product walkthrough · Sample order</small>
           </details>
           <figure>
-            <div class="spread"><a class="figure-zoom" href="assets/campaign-production/focus.webp"><img width="1440" height="838" src="assets/campaign-production/focus.webp" alt="The selected story is highlighted in the outline, preview and editing panel"></a><a class="figure-zoom" href="assets/campaign-production/longform.webp"><img width="1080" height="4876" src="assets/campaign-production/longform.webp" alt="Full newsletter exported from the editor"></a></div>
+            <div class="spread"><a class="figure-zoom" href="assets/campaign-production/en/focus.webp"><img width="1440" height="838" src="assets/campaign-production/en/focus.webp" alt="The selected story is highlighted in the outline, preview and editing panel"></a><a class="figure-zoom" href="assets/campaign-production/longform.webp"><img width="1080" height="4876" src="assets/campaign-production/longform.webp" alt="Full newsletter exported from the editor"></a></div>
             <figcaption>Editors can scroll through the preview and return to the field they were editing.<span>1080 × 4876 px</span></figcaption></figure>
         </article>
         <article id="rules" class="scenario">
@@ -263,8 +285,8 @@
               <button type="button" aria-pressed="false" aria-controls="resolved">Price confirmed</button>
             </div>
             <div aria-live="polite">
-              <div id="conflict"><a class="figure-zoom" href="assets/campaign-production/source.webp"><img width="1440" height="838" src="assets/campaign-production/source.webp" alt="The M95c row retains two possible prices, ¥5,299 and ¥5,099"></a><p>Row 02 lists both ¥5,299 and ¥5,099. The final price stays blank until someone chooses.</p></div>
-              <div id="resolved"><a class="figure-zoom" href="assets/campaign-production/selection.webp"><img width="1440" height="838" src="assets/campaign-production/selection.webp" alt="The M95c graphics for JD.com and Tmall are ready to generate at ¥5,099"></a><p>With ¥5,099 confirmed, the team can generate just the two M95c graphics for JD.com and Tmall.</p></div>
+              <div id="conflict"><a class="figure-zoom" href="assets/campaign-production/en/source.webp"><img width="1440" height="838" src="assets/campaign-production/en/source.webp" alt="The M95c row retains two possible prices, ¥5,299 and ¥5,099"></a><p>Row 02 lists both ¥5,299 and ¥5,099. The final price stays blank until someone chooses.</p></div>
+              <div id="resolved"><a class="figure-zoom" href="assets/campaign-production/en/selection.webp"><img width="1440" height="838" src="assets/campaign-production/en/selection.webp" alt="The M95c graphics for JD.com and Tmall are ready to generate at ¥5,099"></a><p>With ¥5,099 confirmed, the team can generate just the two M95c graphics for JD.com and Tmall.</p></div>
             </div></figure>
         </article>
         <article id="delivery" class="scenario">
@@ -272,13 +294,13 @@
           <p>In this example, the M95c price changes from ¥5,099 to ¥5,299 after review. I grouped the original brief, the reviewer’s note and both versions together so designers can check the correction across channels.</p>
           <details class="workflow-film">
             <summary>Correct a price across two channels · 0:23</summary>
-            <video controls playsinline muted preload="none" width="1440" height="900" aria-label="Correct a price across two channels" poster="assets/campaign-production/review.webp" src="assets/campaign-production/production.mp4">
+            <video controls playsinline muted preload="none" width="1440" height="838" aria-label="Correct a price across two channels" poster="assets/campaign-production/en/review.webp" src="assets/campaign-production/en/production.mp4">
               <track default kind="captions" srclang="en" label="English" src="assets/campaign-production/production-en.vtt">
             </video>
             <small>Product walkthrough · Sample order</small>
           </details>
           <figure>
-            <a class="figure-zoom" href="assets/campaign-production/review.webp"><img width="1440" height="838" src="assets/campaign-production/review.webp" alt="A designer compares the original brief and two versions of the M95c graphic"></a>
+            <a class="figure-zoom" href="assets/campaign-production/en/review.webp"><img width="1440" height="838" src="assets/campaign-production/en/review.webp" alt="A designer compares the original brief and two versions of the M95c graphic"></a>
             <figcaption>Both versions stay with the original request.<span>¥5,099 → ¥5,299</span></figcaption></figure>
         </article>
     </section>

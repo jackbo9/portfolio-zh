@@ -11,6 +11,16 @@
 .production figcaption a {color:var(--blue);text-underline-offset:4px}
 .production .origin {margin-top:22px;font-size:15px}
 .production .spread {display:grid;grid-template-columns:minmax(0,7.75fr) minmax(0,1fr);align-items:center;gap:12px}
+.order-state:not([hidden]) {display:grid;grid-template-columns:44% 1fr;gap:5%;align-items:center;padding:24px 0;font-size:15px;line-height:1.75}
+.order-state strong,.order-state small {display:block}
+.order-state strong {font-size:20px;margin:4px 0 10px}
+.order-state small {color:var(--blue);font:14px ui-monospace,monospace}
+.order-art {aspect-ratio:2.5;background:url("assets/campaign-production/review.webp") 48% 32% / 219% auto;border-radius:6px}
+#order-return .order-art {opacity:.55}
+#order-new .order-art {background-position:48% 86.5%}
+@media(max-width:700px){
+  .order-state:not([hidden]) {grid-template-columns:1fr;gap:16px;padding:8px 0 16px}
+}
 .quote-switch:not([hidden]) {display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:16px}
 .quote-switch button {font:inherit;font-size:15px;border:none;padding:10px 0;min-height:44px;background:none;color:var(--muted);cursor:pointer;letter-spacing:0}
 .quote-switch [aria-pressed=true] {color:var(--blue);box-shadow:inset 0 -2px}
@@ -22,6 +32,7 @@
 .nine-story .routes {margin:28px 0 0;padding:26px 3%;background:#eff1f5;border-block:1px solid #dadfe9;letter-spacing:0}
 .product-overview {margin-top:24px;display:grid;grid-template-columns:2.2fr 1fr;gap:14px 20px}
 .product-overview a {display:flex;flex-direction:column;justify-content:space-between;min-width:0;text-decoration:none;border:0;letter-spacing:0}
+.production .translation-note {display:block;margin-top:12px;font-size:13px;line-height:1.5;color:var(--muted)}
 .product-overview a:first-child {grid-row:span 2}
 .product-overview img {box-shadow:0 4px 12px #2325290c}
 .product-overview span {display:flex;justify-content:space-between;align-items:center;font-size:13px;line-height:1.4;margin-top:7px}
@@ -159,7 +170,9 @@
   .studio-index:has(+ .production) .project-card dl div:nth-child(2) {display:none}
   .quote-switch button {font-size:14px}
 }
-
+html:lang(en) .order-steps {gap:clamp(8px,2vw,24px);justify-content:space-between;max-width:430px}
+html:lang(en) .order-steps button {font-size:clamp(12px,3.6vw,15px)}
+.order-steps button:focus-visible {outline:2px solid var(--blue);outline-offset:2px}
 @container (min-width:651px) {
   .nine-story:lang(en) .workflow-pair li {padding-inline:12px;text-wrap:balance;align-self:center}
 }
@@ -196,6 +209,7 @@
 .nm-stack {width:14%}
 .nm-stack div {aspect-ratio:2/1;overflow:hidden;position:relative;border-radius:.3em;box-shadow:4px -5px white,5px -6px #8894a5,9px -10px white,10px -11px #8894a5,0 6px 15px #20345624}
 .nmap .nm-stack img {position:absolute;width:286%;max-width:none;left:-172.5%;top:-81%;border-radius:0}
+html:lang(en) .nmap .nm-stack img {width:338%;left:-213%;top:-115%}
 .nm-paper {width:4.5em;height:5.4em;background:white;transform:rotate(-7deg);padding:.55em .42em;display:grid;gap:.4em;align-content:start;text-align:left}
 .nm-paper b,.nm-paper em {font:600 .57em/1.6 sans-serif;color:#2859d5}
 .nm-paper i {height:.25em;background:#dce2ea}

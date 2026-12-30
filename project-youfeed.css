@@ -67,7 +67,8 @@
 }
 
 .youfeed .field-result {display:flex;align-items:center;gap:18px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.youfeed #outcomes .field-result strong {font-size:30px;line-height:1.2}
+.youfeed .stand .field-result {margin:12px 0 22px;padding:0;border:0;flex-direction:row;align-items:center}
+.youfeed .stand .field-result strong {color:var(--blue);white-space:nowrap;font-size:30px;line-height:1.2}
 .youfeed .system-sources span {flex:1 1 300px}
 @media(max-width:720px) {
   .voice-strip figcaption {text-wrap:balance}
